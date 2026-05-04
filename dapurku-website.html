@@ -1,0 +1,2343 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dapur Nusantara – Resep Masakan Indonesia Terlengkap & Terpercaya</title>
+<meta name="description" content="Temukan ratusan resep masakan Indonesia autentik, mudah dipraktikkan di rumah. Dari rendang, opor, soto hingga kue tradisional — semua ada di Dapur Nusantara.">
+<meta name="keywords" content="resep masakan indonesia, resep rendang, resep soto, cara memasak, resep mudah">
+<meta property="og:title" content="Dapur Nusantara – Resep Masakan Indonesia Terlengkap">
+<meta property="og:description" content="Resep masakan Indonesia autentik, mudah dipraktikkan di dapur rumah Anda.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Lora:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+/* ============================
+   CSS VARIABLES & RESET
+============================= */
+:root {
+  --yellow:       #F5C518;
+  --yellow-light: #FFF3B0;
+  --yellow-dark:  #D4A400;
+  --maroon:       #7B1D1D;
+  --maroon-dark:  #550F0F;
+  --maroon-light: #A63232;
+  --black:        #1A1A1A;
+  --gray-dark:    #333333;
+  --gray-mid:     #666666;
+  --gray-light:   #F2F2F2;
+  --white:        #FFFFFF;
+  --cream:        #FFFDF5;
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'Lora', Georgia, serif;
+  --font-ui:      'DM Sans', sans-serif;
+  --radius:       8px;
+  --shadow:       0 4px 20px rgba(0,0,0,0.10);
+  --shadow-lg:    0 8px 40px rgba(0,0,0,0.16);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--black);
+  line-height: 1.75;
+  font-size: 17px;
+}
+a { text-decoration: none; color: inherit; }
+img { max-width: 100%; display: block; }
+ul, ol { padding-left: 1.4em; }
+li { margin-bottom: 0.4em; }
+
+/* ============================
+   TYPOGRAPHY
+============================= */
+h1, h2, h3, h4 { font-family: var(--font-display); line-height: 1.25; }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); }
+h3 { font-size: clamp(1.2rem, 2.5vw, 1.7rem); }
+h4 { font-size: 1.15rem; }
+p { margin-bottom: 1.1em; color: var(--gray-dark); }
+
+/* ============================
+   HEADER / NAV
+============================= */
+.site-header {
+  background: var(--maroon);
+  position: sticky; top: 0; z-index: 100;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.3);
+}
+.header-top {
+  background: var(--maroon-dark);
+  text-align: center;
+  padding: 7px 20px;
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: var(--yellow);
+  letter-spacing: 0.5px;
+}
+.header-top a { color: var(--yellow); font-weight: 600; text-decoration: underline; }
+.nav-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  height: 68px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.logo-icon {
+  width: 44px; height: 44px;
+  background: var(--yellow);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+.logo-text {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 1.45rem;
+  color: var(--white);
+  line-height: 1.1;
+}
+.logo-text span { color: var(--yellow); }
+.logo-sub {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: rgba(255,255,255,0.65);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+nav {
+  display: flex; gap: 4px;
+  align-items: center;
+}
+nav a {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  padding: 7px 13px;
+  border-radius: 4px;
+  transition: background 0.2s, color 0.2s;
+}
+nav a:hover, nav a.active {
+  background: var(--yellow);
+  color: var(--maroon-dark);
+}
+.nav-search {
+  display: flex; align-items: center;
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 24px;
+  padding: 5px 14px;
+  gap: 8px;
+  color: var(--white);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.nav-search:hover { background: rgba(255,255,255,0.22); }
+.nav-search svg { width:15px; height:15px; }
+
+/* ============================
+   HERO
+============================= */
+.hero {
+  background: linear-gradient(135deg, var(--maroon-dark) 0%, var(--maroon) 50%, #8B2E2E 100%);
+  position: relative;
+  overflow: hidden;
+  padding: 70px 20px 80px;
+  text-align: center;
+}
+.hero::before {
+  content: '';
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 60% at 80% 20%, rgba(245,197,24,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 10% 90%, rgba(245,197,24,0.08) 0%, transparent 50%);
+}
+.hero-badge {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--maroon-dark);
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 5px 16px;
+  border-radius: 20px;
+  margin-bottom: 18px;
+}
+.hero h1 {
+  color: var(--white);
+  max-width: 760px;
+  margin: 0 auto 18px;
+  font-style: italic;
+}
+.hero h1 span { color: var(--yellow); font-style: normal; }
+.hero-sub {
+  font-family: var(--font-ui);
+  font-size: 17px;
+  color: rgba(255,255,255,0.78);
+  max-width: 560px;
+  margin: 0 auto 32px;
+  line-height: 1.65;
+}
+.hero-cta-wrap { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+.btn-primary {
+  background: var(--yellow);
+  color: var(--maroon-dark);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 15px;
+  padding: 13px 30px;
+  border-radius: 6px;
+  letter-spacing: 0.3px;
+  transition: transform 0.15s, box-shadow 0.15s;
+  border: none; cursor: pointer;
+}
+.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 6px 20px rgba(245,197,24,0.4); }
+.btn-outline {
+  background: transparent;
+  color: var(--white);
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 28px;
+  border-radius: 6px;
+  border: 2px solid rgba(255,255,255,0.5);
+  transition: border-color 0.15s, background 0.15s;
+}
+.btn-outline:hover { border-color: var(--yellow); color: var(--yellow); }
+.hero-stats {
+  display: flex; justify-content: center; gap: 48px;
+  margin-top: 44px; flex-wrap: wrap;
+}
+.hero-stat { text-align: center; }
+.hero-stat-num {
+  font-family: var(--font-display);
+  font-size: 2rem; font-weight: 900;
+  color: var(--yellow);
+  display: block;
+}
+.hero-stat-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: rgba(255,255,255,0.6);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ============================
+   CATEGORY PILLS
+============================= */
+.categories-bar {
+  background: var(--white);
+  border-bottom: 2px solid var(--gray-light);
+  padding: 18px 20px;
+  position: sticky; top: 106px; z-index: 90;
+}
+.categories-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: flex; gap: 10px; overflow-x: auto;
+  scrollbar-width: none;
+  align-items: center;
+}
+.categories-inner::-webkit-scrollbar { display: none; }
+.cat-label {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--gray-mid);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  margin-right: 6px;
+}
+.cat-pill {
+  display: flex; align-items: center; gap: 6px;
+  background: var(--gray-light);
+  color: var(--gray-dark);
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 500;
+  padding: 7px 16px;
+  border-radius: 24px;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.cat-pill:hover, .cat-pill.active {
+  background: var(--maroon);
+  color: var(--white);
+}
+.cat-pill span { font-size: 15px; }
+
+/* ============================
+   MAIN LAYOUT
+============================= */
+.site-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  gap: 48px;
+  align-items: start;
+}
+
+/* ============================
+   SECTION HEADING
+============================= */
+.section-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 28px;
+  padding-bottom: 14px;
+  border-bottom: 3px solid var(--yellow);
+}
+.section-head h2 {
+  font-size: 1.6rem;
+  color: var(--maroon);
+}
+.section-head a {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--maroon);
+  border-bottom: 1px dashed var(--maroon);
+}
+
+/* ============================
+   FEATURED / HERO ARTICLE
+============================= */
+.featured-article {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  margin-bottom: 48px;
+  background: var(--white);
+}
+.featured-img {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  position: relative;
+}
+.featured-img img { width:100%; height:100%; object-fit:cover; transition: transform 0.5s; }
+.featured-article:hover .featured-img img { transform: scale(1.04); }
+.featured-body {
+  padding: 36px 32px;
+  display: flex; flex-direction: column; justify-content: center;
+  background: var(--white);
+}
+.article-cat {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--maroon);
+  background: var(--yellow-light);
+  padding: 3px 10px;
+  border-radius: 3px;
+  display: inline-block;
+  margin-bottom: 12px;
+}
+.featured-body h2 {
+  font-size: 1.55rem;
+  color: var(--black);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+.featured-body h2 a:hover { color: var(--maroon); }
+.article-meta {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: var(--gray-mid);
+  display: flex; gap: 14px; flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.article-meta span { display: flex; align-items: center; gap: 4px; }
+.featured-excerpt {
+  font-size: 15px;
+  color: var(--gray-dark);
+  line-height: 1.7;
+  margin-bottom: 20px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.read-more {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--maroon);
+  border-bottom: 2px solid var(--yellow);
+  padding-bottom: 1px;
+  align-self: flex-start;
+  transition: color 0.2s;
+}
+.read-more:hover { color: var(--yellow-dark); }
+
+/* ============================
+   ARTICLE GRID
+============================= */
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+.article-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.article-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-lg); }
+.card-img {
+  aspect-ratio: 4/3;
+  overflow: hidden;
+  position: relative;
+}
+.card-img img { width:100%; height:100%; object-fit:cover; transition: transform 0.4s; }
+.article-card:hover .card-img img { transform: scale(1.06); }
+.card-body { padding: 20px 22px 22px; }
+.card-body h3 {
+  font-size: 1.1rem;
+  color: var(--black);
+  margin: 8px 0 10px;
+  line-height: 1.35;
+}
+.card-body h3 a:hover { color: var(--maroon); }
+.card-excerpt {
+  font-size: 14px;
+  color: var(--gray-mid);
+  line-height: 1.65;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.card-meta {
+  font-family: var(--font-ui);
+  font-size: 11px;
+  color: var(--gray-mid);
+  display: flex; gap: 12px; flex-wrap: wrap;
+  border-top: 1px solid var(--gray-light);
+  padding-top: 12px;
+}
+
+/* ============================
+   ARTICLE LIST (smaller)
+============================= */
+.article-list { display: flex; flex-direction: column; gap: 20px; margin-bottom: 48px; }
+.article-list-item {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 16px;
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  transition: transform 0.2s;
+}
+.article-list-item:hover { transform: translateX(4px); }
+.list-img { aspect-ratio: 1/1; overflow: hidden; }
+.list-img img { width:100%; height:100%; object-fit:cover; }
+.list-body { padding: 14px 16px 14px 0; display: flex; flex-direction: column; justify-content: center; }
+.list-body h4 { font-size: 1rem; margin-bottom: 5px; line-height: 1.3; }
+.list-body h4 a:hover { color: var(--maroon); }
+.list-meta { font-family: var(--font-ui); font-size: 11px; color: var(--gray-mid); }
+
+/* ============================
+   SIDEBAR
+============================= */
+.sidebar { display: flex; flex-direction: column; gap: 32px; }
+.sidebar-widget {
+  background: var(--white);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+.widget-head {
+  background: var(--maroon);
+  padding: 14px 20px;
+}
+.widget-head h3 {
+  color: var(--white);
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex; align-items: center; gap: 8px;
+}
+.widget-body { padding: 20px; }
+
+/* About widget */
+.about-widget { text-align: center; }
+.about-avatar {
+  width: 80px; height: 80px;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  border: 3px solid var(--yellow);
+  overflow: hidden;
+}
+.about-avatar img { width:100%; height:100%; object-fit: cover; }
+.about-name { font-family: var(--font-display); font-size: 1.1rem; font-weight: 700; margin-bottom: 6px; }
+.about-bio { font-size: 13px; color: var(--gray-mid); line-height: 1.6; margin-bottom: 14px; }
+
+/* Newsletter widget */
+.newsletter-widget {
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+  border-radius: var(--radius);
+  padding: 24px;
+  color: var(--white);
+}
+.newsletter-widget h3 {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  color: var(--yellow);
+  margin-bottom: 8px;
+}
+.newsletter-widget p { font-size: 13px; color: rgba(255,255,255,0.8); margin-bottom: 16px; }
+.nl-input {
+  width: 100%;
+  padding: 10px 14px;
+  border-radius: 5px;
+  border: none;
+  font-family: var(--font-ui);
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+.nl-btn {
+  width: 100%;
+  background: var(--yellow);
+  color: var(--maroon-dark);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Popular posts widget */
+.popular-list { display: flex; flex-direction: column; gap: 14px; }
+.popular-item { display: flex; gap: 12px; align-items: center; }
+.popular-rank {
+  width: 28px; height: 28px;
+  background: var(--yellow);
+  color: var(--maroon-dark);
+  font-family: var(--font-ui);
+  font-weight: 900;
+  font-size: 13px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.popular-img { width:54px; height:54px; border-radius:5px; overflow:hidden; flex-shrink:0; }
+.popular-img img { width:100%; height:100%; object-fit:cover; }
+.popular-title { font-size: 13px; font-family: var(--font-display); font-weight: 700; line-height: 1.3; }
+.popular-title a:hover { color: var(--maroon); }
+.popular-views { font-family: var(--font-ui); font-size: 11px; color: var(--gray-mid); }
+
+/* Tag cloud */
+.tag-cloud { display: flex; flex-wrap: wrap; gap: 8px; }
+.tag {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  background: var(--gray-light);
+  color: var(--gray-dark);
+  padding: 5px 12px;
+  border-radius: 20px;
+  transition: background 0.2s, color 0.2s;
+}
+.tag:hover { background: var(--yellow); color: var(--maroon-dark); }
+
+/* ============================
+   AD PLACEHOLDER
+============================= */
+.ad-placeholder {
+  background: var(--gray-light);
+  border: 2px dashed #ccc;
+  border-radius: var(--radius);
+  padding: 20px;
+  text-align: center;
+  color: var(--gray-mid);
+  font-family: var(--font-ui);
+  font-size: 12px;
+}
+.ad-placeholder-lg { min-height: 250px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:6px; }
+.ad-placeholder-sm { min-height: 90px; display:flex; align-items:center; justify-content:center; }
+
+/* ============================
+   FULL ARTICLE PAGE
+============================= */
+.article-page { display: none; }
+.article-page.active { display: block; }
+
+.article-hero {
+  background: var(--maroon);
+  padding: 48px 20px 0;
+}
+.article-hero-inner {
+  max-width: 900px;
+  margin: 0 auto;
+}
+.article-hero-meta {
+  display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+.article-hero h1 {
+  color: var(--white);
+  font-style: italic;
+  margin-bottom: 18px;
+}
+.article-hero-img {
+  width: 100%; max-width: 900px;
+  aspect-ratio: 16/9;
+  overflow: hidden;
+  border-radius: 8px 8px 0 0;
+  margin-top: 28px;
+}
+.article-hero-img img { width:100%; height:100%; object-fit:cover; }
+
+.article-body-wrap {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 20px 80px;
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 48px;
+  align-items: start;
+}
+.article-content { min-width: 0; }
+
+/* Article prose styles */
+.prose h2 {
+  font-size: 1.7rem;
+  color: var(--maroon);
+  margin: 2em 0 0.6em;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--yellow);
+}
+.prose h3 { color: var(--black); margin: 1.5em 0 0.5em; font-size: 1.25rem; }
+.prose p { color: var(--gray-dark); font-size: 16.5px; line-height: 1.85; }
+.prose ul, .prose ol { margin: 0.6em 0 1.2em 1.4em; }
+.prose li { margin-bottom: 0.5em; color: var(--gray-dark); font-size: 16px; }
+.prose strong { color: var(--black); }
+.prose blockquote {
+  border-left: 4px solid var(--yellow);
+  background: var(--yellow-light);
+  padding: 16px 20px;
+  border-radius: 0 6px 6px 0;
+  margin: 1.5em 0;
+  font-style: italic;
+  color: var(--maroon-dark);
+}
+.prose .tip-box {
+  background: #FFF8E6;
+  border: 1px solid var(--yellow-dark);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 1.5em 0;
+}
+.prose .tip-box-title {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  color: var(--maroon);
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+.prose .warn-box {
+  background: #FFF0F0;
+  border: 1px solid #D0504F;
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin: 1.5em 0;
+}
+.prose .warn-box-title {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  color: #A00;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 6px;
+}
+
+/* Recipe card */
+.recipe-card {
+  background: var(--white);
+  border: 2px solid var(--yellow);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 2em 0;
+  box-shadow: var(--shadow);
+}
+.recipe-card-head {
+  background: var(--maroon);
+  padding: 20px 24px;
+  display: flex; align-items: center; gap: 14px;
+}
+.recipe-card-head h3 { color: var(--white); font-size: 1.3rem; margin: 0; }
+.recipe-icon { font-size: 28px; }
+.recipe-info-bar {
+  display: grid; grid-template-columns: repeat(4, 1fr);
+  border-bottom: 2px solid var(--yellow);
+}
+.recipe-info-item {
+  padding: 14px 12px;
+  text-align: center;
+  border-right: 1px solid var(--gray-light);
+}
+.recipe-info-item:last-child { border-right: none; }
+.recipe-info-label { font-family: var(--font-ui); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--gray-mid); }
+.recipe-info-val { font-family: var(--font-display); font-weight: 700; font-size: 1.1rem; color: var(--maroon); }
+.recipe-body { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.recipe-section h4 { font-family: var(--font-ui); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; color: var(--maroon); margin-bottom: 10px; border-bottom: 1px solid var(--gray-light); padding-bottom: 6px; }
+.recipe-section ul, .recipe-section ol { padding-left: 0; list-style: none; }
+.recipe-section ul li, .recipe-section ol li { padding: 6px 0; border-bottom: 1px solid var(--gray-light); font-size: 14px; color: var(--gray-dark); display: flex; align-items: flex-start; gap: 8px; }
+.recipe-section ul li::before { content: "●"; color: var(--yellow-dark); font-size: 10px; margin-top: 5px; flex-shrink: 0; }
+.recipe-section ol { counter-reset: step; }
+.recipe-section ol li { counter-increment: step; }
+.recipe-section ol li::before { content: counter(step); background: var(--maroon); color: var(--white); width: 20px; height: 20px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 11px; font-family: var(--font-ui); font-weight: 700; flex-shrink: 0; }
+.recipe-print-btn {
+  display: block; width: 100%;
+  background: var(--yellow);
+  color: var(--maroon-dark);
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 14px;
+  padding: 12px;
+  text-align: center;
+  border: none; cursor: pointer;
+  transition: background 0.2s;
+}
+.recipe-print-btn:hover { background: var(--yellow-dark); }
+
+/* Article CTA box */
+.article-cta-box {
+  background: linear-gradient(135deg, var(--maroon), var(--maroon-dark));
+  border-radius: 10px;
+  padding: 32px;
+  text-align: center;
+  margin: 2.5em 0;
+  color: var(--white);
+}
+.article-cta-box h3 { color: var(--yellow); font-style: italic; margin-bottom: 10px; }
+.article-cta-box p { font-size: 15px; color: rgba(255,255,255,0.85); margin-bottom: 20px; }
+
+/* Breadcrumb */
+.breadcrumb {
+  font-family: var(--font-ui);
+  font-size: 13px;
+  color: rgba(255,255,255,0.6);
+  display: flex; gap: 6px; align-items: center; flex-wrap: wrap;
+}
+.breadcrumb a { color: rgba(255,255,255,0.8); }
+.breadcrumb a:hover { color: var(--yellow); }
+.breadcrumb-sep { font-size: 10px; }
+
+/* Author box */
+.author-box {
+  display: flex; gap: 18px; align-items: flex-start;
+  background: var(--white);
+  border: 1px solid var(--gray-light);
+  border-radius: 10px;
+  padding: 22px;
+  margin-top: 3em;
+}
+.author-avatar { width: 70px; height: 70px; border-radius: 50%; overflow: hidden; border: 3px solid var(--yellow); flex-shrink: 0; }
+.author-avatar img { width:100%; height:100%; object-fit:cover; }
+.author-info h4 { font-size: 1rem; margin-bottom: 5px; }
+.author-info p { font-size: 13px; color: var(--gray-mid); margin: 0; }
+
+/* Related posts */
+.related-posts h2 { font-size: 1.4rem; color: var(--maroon); margin-bottom: 20px; padding-bottom: 10px; border-bottom: 3px solid var(--yellow); }
+.related-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.related-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+.related-card img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+.related-card-body { padding: 12px 14px; }
+.related-card-body span { font-family: var(--font-ui); font-size: 11px; color: var(--maroon); text-transform: uppercase; letter-spacing: 0.8px; font-weight: 700; }
+.related-card-body h4 { font-size: 0.95rem; margin-top: 4px; line-height: 1.3; }
+.related-card-body h4 a:hover { color: var(--maroon); }
+
+/* ============================
+   HOMEPAGE STRIPS
+============================= */
+.strip {
+  background: var(--maroon);
+  padding: 48px 20px;
+  text-align: center;
+  margin: 48px 0;
+}
+.strip h2 { color: var(--yellow); font-style: italic; margin-bottom: 12px; }
+.strip p { color: rgba(255,255,255,0.8); max-width: 560px; margin: 0 auto 24px; font-size: 15px; }
+
+/* ============================
+   FOOTER
+============================= */
+.site-footer {
+  background: var(--black);
+  color: rgba(255,255,255,0.7);
+  padding: 56px 20px 24px;
+}
+.footer-inner {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+  gap: 40px; margin-bottom: 40px;
+}
+.footer-about .logo-text { font-size: 1.3rem; margin-bottom: 12px; display: block; }
+.footer-about p { font-size: 13px; line-height: 1.7; color: rgba(255,255,255,0.6); }
+.footer-col h4 { font-family: var(--font-ui); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1.5px; color: var(--yellow); margin-bottom: 16px; }
+.footer-col ul { list-style: none; padding: 0; }
+.footer-col ul li { margin-bottom: 9px; }
+.footer-col ul li a { font-family: var(--font-ui); font-size: 13px; color: rgba(255,255,255,0.6); transition: color 0.2s; }
+.footer-col ul li a:hover { color: var(--yellow); }
+.footer-bottom { border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+.footer-bottom p { font-family: var(--font-ui); font-size: 12px; color: rgba(255,255,255,0.4); margin: 0; }
+.footer-bottom a { color: var(--yellow); }
+
+/* ============================
+   ARTICLE FULL PAGE MODAL
+============================= */
+#article-overlay {
+  display: none;
+  position: fixed; inset: 0; z-index: 1000;
+  background: var(--cream);
+  overflow-y: auto;
+}
+#article-overlay.open { display: block; }
+.overlay-nav {
+  background: var(--maroon-dark);
+  padding: 14px 20px;
+  display: flex; align-items: center; justify-content: space-between;
+  position: sticky; top: 0; z-index: 10;
+}
+.overlay-back {
+  font-family: var(--font-ui);
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--white);
+  display: flex; align-items: center; gap: 8px;
+  cursor: pointer;
+  background: none; border: none;
+}
+.overlay-back:hover { color: var(--yellow); }
+.overlay-breadcrumb {
+  font-family: var(--font-ui);
+  font-size: 12px;
+  color: rgba(255,255,255,0.5);
+}
+
+/* ============================
+   RESPONSIVE
+============================= */
+@media (max-width: 960px) {
+  .site-main { grid-template-columns: 1fr; }
+  .sidebar { display: grid; grid-template-columns: 1fr 1fr; }
+  .featured-article { grid-template-columns: 1fr; }
+  .featured-img { aspect-ratio: 16/9; }
+  .article-body-wrap { grid-template-columns: 1fr; }
+  .recipe-body { grid-template-columns: 1fr; }
+  .footer-inner { grid-template-columns: 1fr 1fr; }
+  .related-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 600px) {
+  nav { display: none; }
+  .article-grid { grid-template-columns: 1fr; }
+  .hero-stats { gap: 24px; }
+  .footer-inner { grid-template-columns: 1fr; }
+  .sidebar { grid-template-columns: 1fr; }
+  .related-grid { grid-template-columns: 1fr; }
+  .recipe-info-bar { grid-template-columns: repeat(2,1fr); }
+}
+
+/* Stars rating */
+.stars { color: var(--yellow); font-size: 13px; }
+.rating { font-family: var(--font-ui); font-size: 12px; color: var(--gray-mid); }
+
+/* Progress bar read */
+.read-progress {
+  position: fixed; top: 0; left: 0; height: 3px;
+  background: var(--yellow);
+  z-index: 9999;
+  width: 0%;
+  transition: width 0.1s;
+}
+
+/* Jump links */
+.toc {
+  background: var(--white);
+  border-left: 4px solid var(--yellow);
+  border-radius: 0 8px 8px 0;
+  padding: 18px 20px;
+  margin: 1.5em 0 2em;
+}
+.toc-title { font-family: var(--font-ui); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: var(--maroon); margin-bottom: 10px; }
+.toc ul { list-style: none; padding: 0; margin: 0; }
+.toc ul li { margin-bottom: 6px; }
+.toc ul li a { font-family: var(--font-ui); font-size: 13px; color: var(--maroon); border-bottom: 1px dashed transparent; }
+.toc ul li a:hover { border-bottom-color: var(--maroon); }
+
+</style>
+</head>
+<body>
+
+<!-- Read Progress Bar -->
+<div class="read-progress" id="readProgress"></div>
+
+<!-- ====================== SITE HEADER ====================== -->
+<header class="site-header">
+  <div class="header-top">
+    🎉 RESEP BARU TIAP MINGGU — <a href="#">Daftar newsletter gratis & dapat e-book 25 Resep Terbaik →</a>
+  </div>
+  <div class="nav-wrapper">
+    <a href="#" class="logo" onclick="showHome(); return false;">
+      <div class="logo-icon">🍲</div>
+      <div>
+        <div class="logo-text">Dapur <span>Nusantara</span></div>
+        <div class="logo-sub">Resep Masakan Indonesia</div>
+      </div>
+    </a>
+    <nav>
+      <a href="#" class="active">Beranda</a>
+      <a href="#">Resep</a>
+      <a href="#">Populer</a>
+      <a href="#">Mudah & Cepat</a>
+      <a href="#">Tips Masak</a>
+      <a href="#">Tentang</a>
+    </nav>
+    <div class="nav-search">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+      Cari resep…
+    </div>
+  </div>
+</header>
+
+<!-- ====================== CATEGORY BAR ====================== -->
+<div class="categories-bar" id="catBar">
+  <div class="categories-inner">
+    <span class="cat-label">Kategori:</span>
+    <a class="cat-pill active" href="#"><span>🍖</span> Daging</a>
+    <a class="cat-pill" href="#"><span>🍗</span> Ayam</a>
+    <a class="cat-pill" href="#"><span>🐟</span> Seafood</a>
+    <a class="cat-pill" href="#"><span>🥦</span> Sayuran</a>
+    <a class="cat-pill" href="#"><span>🍜</span> Mie & Pasta</a>
+    <a class="cat-pill" href="#"><span>🍚</span> Nasi</a>
+    <a class="cat-pill" href="#"><span>🍲</span> Sup & Soto</a>
+    <a class="cat-pill" href="#"><span>🥘</span> Tumis</a>
+    <a class="cat-pill" href="#"><span>🍰</span> Kue & Camilan</a>
+    <a class="cat-pill" href="#"><span>🥤</span> Minuman</a>
+    <a class="cat-pill" href="#"><span>⚡</span> 30 Menit</a>
+    <a class="cat-pill" href="#"><span>🌶️</span> Pedas</a>
+  </div>
+</div>
+
+<!-- ====================== HOMEPAGE ====================== -->
+<div id="homepage">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-badge">🔥 Resep Terpercaya Sejak 2015</div>
+    <h1>Masak Lebih Enak,<br><span>Lebih Percaya Diri</span> — Mulai Hari Ini</h1>
+    <p class="hero-sub">Ratusan resep masakan Indonesia autentik dengan panduan langkah demi langkah yang mudah diikuti, bahkan untuk pemula sekalipun.</p>
+    <div class="hero-cta-wrap">
+      <a href="#" class="btn-primary" onclick="openArticle(0); return false;">Mulai Masak Sekarang →</a>
+      <a href="#" class="btn-outline">Lihat Semua Resep</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><span class="hero-stat-num">350+</span><span class="hero-stat-label">Resep Lengkap</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">2.4jt</span><span class="hero-stat-label">Pembaca / Bulan</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">98%</span><span class="hero-stat-label">Berhasil di Rumah</span></div>
+      <div class="hero-stat"><span class="hero-stat-num">4.9★</span><span class="hero-stat-label">Rating Rata-rata</span></div>
+    </div>
+  </section>
+
+  <!-- AD BANNER TOP -->
+  <div style="max-width:1200px;margin:28px auto 0;padding:0 20px;">
+    <div class="ad-placeholder ad-placeholder-sm">
+      <!-- Google AdSense: Leaderboard 728x90 -->
+      <div>📢 <strong>Iklan</strong> — Google AdSense 728×90 Leaderboard</div>
+    </div>
+  </div>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="site-main">
+    <div class="content">
+
+      <!-- FEATURED ARTICLE -->
+      <div class="section-head">
+        <h2>🔥 Artikel Terbaru</h2>
+        <a href="#">Lihat Semua →</a>
+      </div>
+
+      <div class="featured-article">
+        <div class="featured-img">
+          <img src="https://images.unsplash.com/photo-1624727828489-a1e03b79bba8?w=800&q=80" alt="Rendang Daging Sapi Asli Minang" loading="lazy">
+        </div>
+        <div class="featured-body">
+          <span class="article-cat">🍖 Daging Sapi</span>
+          <h2><a href="#" onclick="openArticle(0); return false;">Rendang Daging Sapi Asli Minang: Rahasia Bumbu & Cara Memasak yang Benar Agar Hitam Pekat dan Tidak Alot</a></h2>
+          <div class="article-meta">
+            <span>👤 Dewi Rahayu</span>
+            <span>📅 28 April 2025</span>
+            <span>⏱ 15 menit baca</span>
+            <span>⭐ 4.9/5 (847 penilaian)</span>
+          </div>
+          <p class="featured-excerpt">Pernah masak rendang tapi hasilnya pucat, kuah masih banyak, dan daging alot? Kamu tidak sendirian. Rendang autentik Minangkabau bukan sekadar gulai yang dimasak lama — ada teknik, urutan bumbu, dan tanda-tanda kematangan yang harus kamu pahami. Setelah menguasai resep ini, kamu tidak akan pernah mau beli rendang lagi.</p>
+          <a href="#" class="read-more" onclick="openArticle(0); return false;">Baca Artikel Lengkap →</a>
+        </div>
+      </div>
+
+      <!-- AD IN-CONTENT -->
+      <div class="ad-placeholder" style="margin-bottom:32px; min-height:100px; display:flex; align-items:center; justify-content:center;">
+        <!-- Google AdSense: In-article Ad 336x280 -->
+        📢 <strong>Iklan</strong> — Google AdSense In-Article 336×280
+      </div>
+
+      <!-- ARTICLE GRID 4 -->
+      <div class="article-grid">
+        <!-- Card 2 -->
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1617529497765-bb5c4a2e59c8?w=600&q=80" alt="Soto Ayam Lamongan" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">🍲 Sup & Soto</span>
+            <h3><a href="#" onclick="openArticle(1); return false;">Soto Ayam Lamongan Kuah Kuning yang Gurih, Segar, dan Bikin Nagih — Resep Warung Legendaris</a></h3>
+            <p class="card-excerpt">Kuah bening kekuningan, aroma koya yang harum, topping yang lengkap. Ini versi autentik Soto Lamongan yang bikin kamu kangen kampung halaman.</p>
+            <div class="card-meta">
+              <span>📅 25 Apr 2025</span>
+              <span>⏱ 45 mnt memasak</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=600&q=80" alt="Nasi Goreng Spesial" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">🍚 Nasi</span>
+            <h3><a href="#" onclick="openArticle(2); return false;">Nasi Goreng Spesial Resto dengan 7 Rahasia yang Tidak Pernah Diajarkan di Mana Pun</a></h3>
+            <p class="card-excerpt">Nasi goreng rumahan vs nasi goreng resto beda banget rasanya. Kami bocorkan semua rahasianya — mulai dari jenis nasi, urutan masak, hingga teknik api besar.</p>
+            <div class="card-meta">
+              <span>📅 22 Apr 2025</span>
+              <span>⏱ 20 mnt memasak</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=600&q=80" alt="Ayam Bakar" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">🍗 Ayam</span>
+            <h3><a href="#" onclick="openArticle(3); return false;">Ayam Bakar Kecap Madu yang Meresap hingga ke Tulang — Anti Gosong, Anti Hambar</a></h3>
+            <p class="card-excerpt">Bumbu meresap sempurna, kulit karamelisasi indah, daging juicy di dalam. Panduan lengkap ayam bakar sempurna dengan teknik marinasi 2 jam.</p>
+            <div class="card-meta">
+              <span>📅 20 Apr 2025</span>
+              <span>⏱ 60 mnt memasak</span>
+              <span class="stars">★★★★★</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=600&q=80" alt="Mie Goreng Jawa" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">🍜 Mie</span>
+            <h3><a href="#" onclick="openArticle(4); return false;">Mie Goreng Jawa Asli: Bedanya dengan Mie Goreng Biasa dan Kenapa Rasa Ini Tidak Terlupakan</a></h3>
+            <p class="card-excerpt">Ada bumbu rahasia dalam mie goreng Jawa yang membuat rasanya begitu khas dan dalam. Kecap petis, bawang merah goreng, dan teknik memasak yang tepat.</p>
+            <div class="card-meta">
+              <span>📅 18 Apr 2025</span>
+              <span>⏱ 25 mnt memasak</span>
+              <span class="stars">★★★★☆</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION: TIPS MEMASAK -->
+      <div class="section-head">
+        <h2>💡 Tips & Teknik Memasak</h2>
+        <a href="#">Lihat Semua →</a>
+      </div>
+      <div class="article-list">
+        <div class="article-list-item">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1607877361964-d8a3d2ef77c2?w=300&q=80" alt="Cara menumis bumbu" loading="lazy">
+          </div>
+          <div class="list-body">
+            <span class="article-cat" style="margin-bottom:6px;">Tips</span>
+            <h4><a href="#" onclick="openArticle(5); return false;">Cara Menumis Bumbu yang Benar: 5 Kesalahan Fatal yang Merusak Cita Rasa Masakan</a></h4>
+            <p class="list-meta">📅 15 Apr 2025 • ⏱ 8 mnt baca • 👀 124.500 views</p>
+          </div>
+        </div>
+        <div class="article-list-item">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1605522561233-768ad7a8fabf?w=300&q=80" alt="Santan kelapa segar" loading="lazy">
+          </div>
+          <div class="list-body">
+            <span class="article-cat" style="margin-bottom:6px;">Tips</span>
+            <h4><a href="#" onclick="openArticle(6); return false;">Rahasia Santan Tidak Pecah saat Dimasak: Teknik Chef Profesional yang Wajib Diketahui</a></h4>
+            <p class="list-meta">📅 12 Apr 2025 • ⏱ 7 mnt baca • 👀 98.200 views</p>
+          </div>
+        </div>
+        <div class="article-list-item">
+          <div class="list-img">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=300&q=80" alt="Bumbu dasar masakan" loading="lazy">
+          </div>
+          <div class="list-body">
+            <span class="article-cat" style="margin-bottom:6px;">Panduan</span>
+            <h4><a href="#" onclick="openArticle(7); return false;">3 Bumbu Dasar Masakan Indonesia yang Wajib Selalu Tersedia di Kulkas Anda</a></h4>
+            <p class="list-meta">📅 10 Apr 2025 • ⏱ 10 mnt baca • 👀 210.000 views</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- AD IN-CONTENT 2 -->
+      <div class="ad-placeholder" style="margin-bottom:32px; min-height:100px; display:flex; align-items:center; justify-content:center;">
+        📢 <strong>Iklan</strong> — Google AdSense In-Article 728×90
+      </div>
+
+      <!-- SECTION: RESEP CEPAT -->
+      <div class="section-head">
+        <h2>⚡ Resep 30 Menit</h2>
+        <a href="#">Lihat Semua →</a>
+      </div>
+      <div class="article-grid">
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=600&q=80" alt="Tumis Kangkung Terasi" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">⚡ Cepat & Mudah</span>
+            <h3><a href="#" onclick="openArticle(8); return false;">Tumis Kangkung Belacan (Terasi) yang Wangi, Pedas, dan Siap dalam 10 Menit</a></h3>
+            <p class="card-excerpt">Rahasia sayuran hijau tetap segar dan tidak berair saat ditumis. Teknik yang sama dipakai oleh koki restoran Thailand dan Indonesia terbaik.</p>
+            <div class="card-meta"><span>📅 8 Apr 2025</span><span>⏱ 10 mnt</span><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+        <div class="article-card">
+          <div class="card-img">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&q=80" alt="Telur Balado" loading="lazy">
+          </div>
+          <div class="card-body">
+            <span class="article-cat">⚡ Cepat & Mudah</span>
+            <h3><a href="#" onclick="openArticle(9); return false;">Telur Balado yang Meledak di Mulut: Kombinasi Pedas-Gurih yang Membuatnya Jadi Lauk Favorit Semua Usia</a></h3>
+            <p class="card-excerpt">Saus balado yang menempel sempurna di telur goreng, dengan keseimbangan cabai, tomat, dan bawang yang tidak ada duanya. Resep yang sudah dicoba 50.000+ orang.</p>
+            <div class="card-meta"><span>📅 5 Apr 2025</span><span>⏱ 20 mnt</span><span class="stars">★★★★★</span></div>
+          </div>
+        </div>
+      </div>
+
+    </div><!-- /content -->
+
+    <!-- ====================== SIDEBAR ====================== -->
+    <aside class="sidebar">
+
+      <!-- ABOUT -->
+      <div class="sidebar-widget">
+        <div class="widget-head"><h3>👩‍🍳 Tentang Kami</h3></div>
+        <div class="widget-body about-widget">
+          <div class="about-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="Dewi Rahayu">
+          </div>
+          <div class="about-name">Dewi Rahayu</div>
+          <p class="about-bio">Lahir dan besar di Padang, saya percaya masakan rumahan yang dibuat dengan cinta selalu lebih enak. Di sini saya berbagi resep autentik yang sudah diuji puluhan kali.</p>
+          <a href="#" class="btn-primary" style="display:inline-block; font-size:13px; padding:9px 22px;">Selengkapnya →</a>
+        </div>
+      </div>
+
+      <!-- AD SIDEBAR -->
+      <div class="ad-placeholder ad-placeholder-lg">
+        📢 Google AdSense<br><strong>300×250 Medium Rectangle</strong><br><small>Sidebar Ad Unit</small>
+      </div>
+
+      <!-- NEWSLETTER -->
+      <div class="newsletter-widget">
+        <h3>📩 Dapat Resep Gratis!</h3>
+        <p>Bergabung dengan 85.000+ pembaca dan dapatkan resep baru setiap minggu langsung di kotak masuk Anda.</p>
+        <input class="nl-input" type="email" placeholder="Masukkan email Anda…">
+        <button class="nl-btn">Ya, Kirim Resepnya! 🎉</button>
+        <p style="font-size:11px; margin-top:10px; color:rgba(255,255,255,0.5);">Bebas spam. Berhenti berlangganan kapan saja.</p>
+      </div>
+
+      <!-- POPULAR POSTS -->
+      <div class="sidebar-widget">
+        <div class="widget-head"><h3>🔥 Paling Banyak Dibaca</h3></div>
+        <div class="widget-body">
+          <div class="popular-list">
+            <div class="popular-item">
+              <div class="popular-rank">1</div>
+              <div class="popular-img"><img src="https://images.unsplash.com/photo-1624727828489-a1e03b79bba8?w=100&q=80" alt="Rendang"></div>
+              <div><div class="popular-title"><a href="#" onclick="openArticle(0);return false;">Rendang Daging Sapi Asli Minang</a></div><div class="popular-views">⭐ 4.9 • 847 ulasan</div></div>
+            </div>
+            <div class="popular-item">
+              <div class="popular-rank">2</div>
+              <div class="popular-img"><img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=100&q=80" alt="Nasi Goreng"></div>
+              <div><div class="popular-title"><a href="#" onclick="openArticle(2);return false;">7 Rahasia Nasi Goreng Spesial</a></div><div class="popular-views">⭐ 4.8 • 623 ulasan</div></div>
+            </div>
+            <div class="popular-item">
+              <div class="popular-rank">3</div>
+              <div class="popular-img"><img src="https://images.unsplash.com/photo-1617529497765-bb5c4a2e59c8?w=100&q=80" alt="Soto"></div>
+              <div><div class="popular-title"><a href="#" onclick="openArticle(1);return false;">Soto Ayam Lamongan Kuah Kuning</a></div><div class="popular-views">⭐ 4.9 • 512 ulasan</div></div>
+            </div>
+            <div class="popular-item">
+              <div class="popular-rank">4</div>
+              <div class="popular-img"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=100&q=80" alt="Telur Balado"></div>
+              <div><div class="popular-title"><a href="#" onclick="openArticle(9);return false;">Telur Balado Meledak di Mulut</a></div><div class="popular-views">⭐ 4.8 • 489 ulasan</div></div>
+            </div>
+            <div class="popular-item">
+              <div class="popular-rank">5</div>
+              <div class="popular-img"><img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=100&q=80" alt="Bumbu dasar"></div>
+              <div><div class="popular-title"><a href="#" onclick="openArticle(7);return false;">3 Bumbu Dasar Wajib di Kulkas</a></div><div class="popular-views">⭐ 4.7 • 430 ulasan</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- AD SIDEBAR 2 -->
+      <div class="ad-placeholder ad-placeholder-lg">
+        📢 Google AdSense<br><strong>300×600 Half Page</strong><br><small>Sidebar Ad Unit</small>
+      </div>
+
+      <!-- TAGS -->
+      <div class="sidebar-widget">
+        <div class="widget-head"><h3>🏷️ Tag Populer</h3></div>
+        <div class="widget-body">
+          <div class="tag-cloud">
+            <a class="tag" href="#">rendang</a><a class="tag" href="#">soto</a><a class="tag" href="#">nasi goreng</a><a class="tag" href="#">ayam bakar</a><a class="tag" href="#">sambal</a><a class="tag" href="#">gado-gado</a><a class="tag" href="#">opor</a><a class="tag" href="#">gulai</a><a class="tag" href="#">bakso</a><a class="tag" href="#">semur</a><a class="tag" href="#">ikan bakar</a><a class="tag" href="#">tempe</a><a class="tag" href="#">tahu</a><a class="tag" href="#">sayur lodeh</a><a class="tag" href="#">rawon</a><a class="tag" href="#">pecel</a><a class="tag" href="#">sate</a><a class="tag" href="#">bubur ayam</a>
+          </div>
+        </div>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- STRIP CTA -->
+  <div class="strip">
+    <div style="max-width:700px; margin:0 auto;">
+      <h2>Sudah 2.4 Juta Orang Masak Lebih Enak Bersama Kami</h2>
+      <p>Bergabunglah sekarang dan dapatkan akses ke ratusan resep, tips eksklusif, dan panduan memasak yang komprehensif — semuanya gratis.</p>
+      <a href="#" class="btn-primary">Mulai Jelajahi Resep →</a>
+    </div>
+  </div>
+
+</div><!-- /homepage -->
+
+<!-- ====================== ARTICLE OVERLAY ====================== -->
+<div id="article-overlay">
+  <div class="overlay-nav">
+    <button class="overlay-back" onclick="closeArticle()">
+      ← Kembali ke Beranda
+    </button>
+    <span class="overlay-breadcrumb" id="overlayBreadcrumb">Beranda / Artikel</span>
+  </div>
+  <div id="article-content"></div>
+</div>
+
+<!-- ====================== FOOTER ====================== -->
+<footer class="site-footer" id="siteFooter">
+  <div class="footer-inner">
+    <div class="footer-about">
+      <span class="logo-text">Dapur <span style="color:var(--yellow)">Nusantara</span></span>
+      <p>Platform resep masakan Indonesia terpercaya dengan panduan langkah demi langkah yang jelas, mudah diikuti, dan sudah diuji berkali-kali di dapur rumahan.</p>
+      <div style="margin-top:16px; display:flex; gap:12px;">
+        <a href="#" style="background:var(--maroon); width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:16px;">📘</a>
+        <a href="#" style="background:var(--maroon); width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:16px;">📸</a>
+        <a href="#" style="background:var(--maroon); width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:16px;">▶️</a>
+        <a href="#" style="background:var(--maroon); width:36px; height:36px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:16px;">🐦</a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Kategori Resep</h4>
+      <ul>
+        <li><a href="#">Daging Sapi & Kambing</a></li>
+        <li><a href="#">Ayam & Bebek</a></li>
+        <li><a href="#">Seafood</a></li>
+        <li><a href="#">Sayuran & Tahu Tempe</a></li>
+        <li><a href="#">Nasi & Bubur</a></li>
+        <li><a href="#">Mie & Pasta</a></li>
+        <li><a href="#">Sup & Soto</a></li>
+        <li><a href="#">Kue Tradisional</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Konten Populer</h4>
+      <ul>
+        <li><a href="#">Resep untuk Pemula</a></li>
+        <li><a href="#">Masak 30 Menit</a></li>
+        <li><a href="#">Resep Diet Sehat</a></li>
+        <li><a href="#">Masakan Hari Raya</a></li>
+        <li><a href="#">Bekal Anak Sekolah</a></li>
+        <li><a href="#">Resep Budget Hemat</a></li>
+        <li><a href="#">Tips Dapur</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Informasi</h4>
+      <ul>
+        <li><a href="#">Tentang Kami</a></li>
+        <li><a href="#">Kontak</a></li>
+        <li><a href="#">Kebijakan Privasi</a></li>
+        <li><a href="#">Disclaimer</a></li>
+        <li><a href="#">Pasang Iklan</a></li>
+        <li><a href="#">Sitemap</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 Dapur Nusantara. Seluruh konten dilindungi hak cipta. Dibuat dengan ❤️ di Indonesia.</p>
+    <p>Website ini berpartisipasi dalam program <a href="#">Google AdSense</a>.</p>
+  </div>
+</footer>
+
+<!-- ====================== ARTICLE DATA ====================== -->
+<script>
+const articles = [
+
+// ============================================================
+// ARTICLE 0: RENDANG
+// ============================================================
+{
+  title: "Rendang Daging Sapi Asli Minang: Rahasia Bumbu & Cara Memasak yang Benar Agar Hitam Pekat dan Tidak Alot",
+  category: "Daging Sapi",
+  author: "Dewi Rahayu",
+  date: "28 April 2025",
+  readTime: "15 menit",
+  rating: "4.9",
+  ratingCount: "847",
+  img: "https://images.unsplash.com/photo-1624727828489-a1e03b79bba8?w=1200&q=80",
+  imgAlt: "Rendang daging sapi hitam pekat dalam mangkuk",
+  content: `
+    <div class="toc">
+      <div class="toc-title">📋 Daftar Isi</div>
+      <ul>
+        <li><a href="#">Mengapa Rendang Kamu Selalu Gagal?</a></li>
+        <li><a href="#">Perbedaan Rendang Asli vs Rendang Abal-abal</a></li>
+        <li><a href="#">Bumbu Lengkap & Takaran Tepat</a></li>
+        <li><a href="#">Cara Memasak Step-by-Step</a></li>
+        <li><a href="#">Tanda-tanda Rendang Sudah Matang Sempurna</a></li>
+        <li><a href="#">Tips Penyimpanan</a></li>
+      </ul>
+    </div>
+
+    <h2>Mengapa Rendang Kamu Selalu Gagal?</h2>
+    <p>Coba ingat kembali — terakhir kali kamu masak rendang, seperti apa hasilnya? Daging yang masih agak keras, kuah yang tidak mau kering, atau warna yang masih coklat pucat dan tidak pekat seperti rendang warung Padang favoritmu?</p>
+    <p>Kalau iya, kamu bukan satu-satunya. Rendang adalah salah satu masakan Indonesia yang paling sering gagal di tangan pemula — bahkan di tangan yang sudah memasak bertahun-tahun sekalipun. Bukan karena resepnya sulit, tapi karena ada beberapa <strong>prinsip fundamental</strong> yang sering diabaikan.</p>
+    <p>Setelah tiga tahun bolak-balik ke Bukittinggi dan belajar langsung dari nenek-nenek Minang yang sudah memasak rendang sejak sebelum kami lahir, saya akhirnya memahami apa yang selama ini salah. Dan di artikel ini, saya akan membagikan semua rahasianya — tanpa disembunyikan.</p>
+
+    <blockquote>"Rendang bukan sekadar masakan. Ia adalah filosofi — tentang kesabaran, tentang proses, tentang bagaimana sesuatu yang luar biasa hanya bisa lahir dari waktu yang cukup." — Ibu Siti, Bukittinggi</blockquote>
+
+    <h2>Perbedaan Rendang Asli vs Rendang Abal-abal</h2>
+    <p>Sebelum mulai, kita perlu meluruskan satu hal penting. Ada tiga tingkatan "rendang" yang perlu kamu kenal:</p>
+    <ul>
+      <li><strong>Kalio</strong> — Masih dalam tahap awal, kuah masih banyak, berwarna kuning-kecoklatan. Ini bukan rendang, tapi sering dijual sebagai rendang di warung murah.</li>
+      <li><strong>Rendang setengah kering</strong> — Kuah sudah agak mengering, bumbu mulai menempel, warna coklat gelap. Enak, tapi belum otentik.</li>
+      <li><strong>Rendang kering (autentik)</strong> — Semua cairan sudah menguap, bumbu menggoreng dalam minyak kelapa yang keluar dari santan, warna hitam kecoklatan, daging lunak tapi tidak hancur. <em>Inilah yang kita tuju.</em></li>
+    </ul>
+
+    <div class="tip-box">
+      <div class="tip-box-title">💡 Fakta Menarik</div>
+      <p>Rendang kering yang benar bisa tahan hingga 1 bulan di suhu ruang dan 3 bulan di kulkas tanpa pengawet. Inilah kenapa dulu rendang dibawa sebagai bekal pelayaran jarak jauh oleh orang Minang.</p>
+    </div>
+
+    <h2>Bumbu Lengkap & Takaran Tepat</h2>
+    <p>Ini bukan rendang instan, dan saya tidak akan meminta kamu menggunakan bumbu kemasan. Rendang asli membutuhkan bumbu segar yang dihaluskan sendiri. Tapi tenang — prosesnya tidak serumit yang kamu bayangkan.</p>
+    <p>Untuk rendang dengan <strong>1 kg daging sapi</strong> (4–6 porsi), inilah yang kamu butuhkan:</p>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🍖</div>
+        <h3>Rendang Daging Sapi Asli Minang</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">30 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">3–4 jam</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">4–6 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Menengah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>1 kg daging sapi sengkel atau gandik (potong 5x5cm)</li>
+            <li>1,5 liter santan dari 2 butir kelapa tua</li>
+            <li>4 batang serai, memarkan</li>
+            <li>6 lembar daun jeruk purut</li>
+            <li>3 lembar daun kunyit</li>
+            <li>2 lembar daun salam</li>
+            <li>Garam secukupnya</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Halus</h4>
+          <ul>
+            <li>200g cabai merah keriting (bisa dikurangi)</li>
+            <li>10 butir bawang merah besar</li>
+            <li>6 siung bawang putih</li>
+            <li>3 cm jahe segar</li>
+            <li>3 cm lengkuas segar</li>
+            <li>2 cm kunyit segar</li>
+            <li>3 butir kemiri, sangrai</li>
+            <li>1 sdt ketumbar sangrai</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Haluskan semua bumbu halus menggunakan blender atau ulekan. Jika menggunakan blender, tambahkan sedikit minyak agar lebih mudah halus.</li>
+            <li>Masukkan santan, bumbu halus, serai, daun jeruk, daun kunyit, dan daun salam ke dalam wajan besar. Aduk rata.</li>
+            <li>Masukkan daging. Nyalakan api sedang-besar. Aduk terus selama 15 menit pertama agar santan tidak pecah sebelum waktunya.</li>
+            <li>Setelah mendidih, kecilkan api ke sedang. Masak selama 1,5 jam dengan tutup terbuka. Aduk sesekali.</li>
+            <li>Setelah kuah mulai berkurang, kecilkan api ke kecil. Aduk lebih sering, terutama di bagian dasar.</li>
+            <li>Terus masak 1–2 jam lagi hingga semua cairan menguap dan bumbu menggoreng dalam minyak kelapa yang sudah keluar dari santan.</li>
+            <li>Rendang siap saat warnanya sudah hitam gelap, berbunyi mendesis ketika diaduk, dan tidak ada lagi cairan berair.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <h2>Tanda-tanda Rendang Sudah Matang Sempurna</h2>
+    <p>Ini adalah bagian yang paling penting dan paling sering dilewatkan. Banyak orang mematikan kompor terlalu awal karena takut gosong. Padahal inilah yang membuat rendang mereka tidak pernah mencapai level autentik.</p>
+    <p>Rendang matang sempurna memiliki tanda-tanda berikut:</p>
+    <ul>
+      <li>✅ <strong>Warna hitam kecoklatan gelap</strong> — bukan coklat muda</li>
+      <li>✅ <strong>Minyak kelapa berwarna oranye kemerahan</strong> terpisah di permukaan</li>
+      <li>✅ <strong>Berbunyi mendesis</strong> seperti menggoreng ketika diaduk — ini tanda sedang "menggoreng" dalam minyak kelapa</li>
+      <li>✅ <strong>Aroma harum sangat kuat</strong> — bumbu yang sudah karamelisasi sempurna</li>
+      <li>✅ <strong>Daging bisa dipotong dengan mudah</strong> tapi tidak hancur ketika ditekan</li>
+    </ul>
+
+    <div class="warn-box">
+      <div class="warn-box-title">⚠️ Perhatian</div>
+      <p>Di fase akhir memasak rendang, api harus benar-benar kecil dan kamu tidak boleh meninggalkan kompor. Aduk setiap 2–3 menit untuk mencegah gosong. Inilah mengapa rendang membutuhkan "kesabaran aktif" — bukan hanya ditinggal begitu saja.</p>
+    </div>
+
+    <h2>Tips Penyimpanan Rendang</h2>
+    <p>Salah satu kelebihan rendang kering yang benar adalah daya tahannya yang luar biasa. Ini karena rendang telah melalui proses pemasakan panjang yang berfungsi seperti sterilisasi alami:</p>
+    <ul>
+      <li><strong>Suhu ruang:</strong> Hingga 3–4 minggu jika disimpan dalam wadah tertutup rapat</li>
+      <li><strong>Kulkas:</strong> Hingga 3 bulan dalam wadah kedap udara</li>
+      <li><strong>Freezer:</strong> Hingga 6 bulan — panaskan kembali di wajan tanpa air</li>
+    </ul>
+
+    <div class="article-cta-box">
+      <h3>Suka Resep Ini? Simpan untuk Masak Nanti!</h3>
+      <p>Bergabung dengan 85.000+ pecinta masakan Indonesia. Dapatkan resep baru setiap minggu, tips eksklusif, dan panduan memasak lengkap — langsung di kotak masuk Anda.</p>
+      <a href="#" class="btn-primary">📩 Daftar Newsletter Gratis →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 1: SOTO AYAM LAMONGAN
+// ============================================================
+{
+  title: "Soto Ayam Lamongan Kuah Kuning yang Gurih, Segar, dan Bikin Nagih — Resep Warung Legendaris",
+  category: "Sup & Soto",
+  author: "Dewi Rahayu",
+  date: "25 April 2025",
+  readTime: "12 menit",
+  rating: "4.9",
+  ratingCount: "512",
+  img: "https://images.unsplash.com/photo-1617529497765-bb5c4a2e59c8?w=1200&q=80",
+  imgAlt: "Semangkuk soto ayam lamongan kuah kuning dengan topping lengkap",
+  content: `
+    <div class="toc">
+      <div class="toc-title">📋 Daftar Isi</div>
+      <ul>
+        <li><a href="#">Apa yang Membuat Soto Lamongan Berbeda?</a></li>
+        <li><a href="#">Rahasia Kuah yang Bening dan Gurih</a></li>
+        <li><a href="#">Resep Lengkap dengan Koya</a></li>
+        <li><a href="#">Cara Penyajian yang Benar</a></li>
+      </ul>
+    </div>
+
+    <h2>Soto yang Selalu Bikin Rindu Kampung Halaman</h2>
+    <p>Ada yang unik dari Soto Lamongan. Di antara puluhan jenis soto yang tersebar dari Sabang sampai Merauke, Soto Lamongan punya posisi istimewa. Bukan hanya karena kuah kuningnya yang bening namun kaya rasa — tapi juga karena satu bahan ajaib bernama <strong>koya</strong>.</p>
+    <p>Koya adalah campuran kerupuk udang sangrai yang dihaluskan bersama bawang putih goreng. Satu sendok koya yang ditaburkan di atas soto, mengaduknya, dan menghirup aroma yang mengepul — itu adalah pengalaman kuliner yang tidak bisa digantikan oleh apapun.</p>
+    <p>Di artikel ini, saya akan berbagi resep soto ayam Lamongan yang sudah saya sempurnakan selama bertahun-tahun, dengan teknik kuah yang biasanya hanya diketahui oleh para penjual soto profesional.</p>
+
+    <h2>Rahasia Kuah yang Bening, Gurih, tapi Dalam Rasanya</h2>
+    <p>Banyak yang bertanya: bagaimana kuah soto bisa begitu bening tapi rasanya sangat kaya? Jawabannya ada pada <strong>tiga teknik krusial</strong> yang biasa dilewatkan:</p>
+    <ul>
+      <li><strong>Blanching ayam sebelum dimasak.</strong> Rebus ayam dalam air mendidih selama 3 menit, buang airnya, baru mulai memasak dengan air baru. Ini menghilangkan kotoran dan membuat kuah tetap bening.</li>
+      <li><strong>Api kecil, waktu lama.</strong> Kuah soto tidak boleh bergejolak terlalu keras saat direbus. Api sedang-kecil menghasilkan kaldu yang jernih, sementara api besar membuat kuah keruh dan berbuih berlebihan.</li>
+      <li><strong>Bumbu halus ditumis dulu, baru masuk kuah.</strong> Jangan langsung masukkan bumbu ke dalam rebusan air. Tumis dulu sampai harum dan matang sempurna. Ini adalah fondasi rasa yang tidak boleh dikompromikan.</li>
+    </ul>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🍲</div>
+        <h3>Soto Ayam Lamongan + Koya</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">20 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">60 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">4–5 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>1 ekor ayam kampung, potong 8</li>
+            <li>2 liter air untuk kuah</li>
+            <li>3 batang serai, memarkan</li>
+            <li>4 lembar daun jeruk</li>
+            <li>2 lembar daun salam</li>
+            <li>2 cm lengkuas, memarkan</li>
+            <li>Garam, gula, kaldu bubuk secukupnya</li>
+            <li>3 sdm minyak untuk menumis</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Halus</h4>
+          <ul>
+            <li>8 butir bawang merah</li>
+            <li>5 siung bawang putih</li>
+            <li>3 cm kunyit segar, bakar</li>
+            <li>2 cm jahe</li>
+            <li>3 butir kemiri, sangrai</li>
+            <li>1 sdt ketumbar</li>
+            <li>½ sdt merica butir</li>
+          </ul>
+          <h4 style="margin-top:16px;">✨ Koya (Wajib!)</h4>
+          <ul>
+            <li>100g kerupuk udang, goreng/sangrai</li>
+            <li>4 siung bawang putih, goreng hingga keemasan</li>
+            <li>½ sdt garam</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Blanching ayam: rebus dalam air mendidih 3 menit, buang airnya. Cuci bersih ayam.</li>
+            <li>Tumis bumbu halus dalam minyak panas hingga harum dan berubah warna (sekitar 10 menit).</li>
+            <li>Masukkan ayam, aduk rata dengan bumbu. Tambahkan serai, daun jeruk, daun salam, lengkuas.</li>
+            <li>Tuang 2 liter air. Rebus dengan api sedang. Setelah mendidih, kecilkan api.</li>
+            <li>Masak 40–50 menit atau hingga ayam sangat empuk. Koreksi rasa dengan garam dan gula.</li>
+            <li>Angkat ayam, suwir-suwir dagingnya. Sisihkan tulang (boleh dikembalikan ke kuah untuk lebih gurih).</li>
+            <li>Buat koya: haluskan kerupuk udang dan bawang putih goreng bersama garam hingga jadi bubuk halus.</li>
+            <li>Sajikan: nasi putih atau lontong dalam mangkuk, siram kuah panas, beri topping, dan taburi koya secukupnya.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <h2>Topping Lengkap ala Warung Soto Lamongan</h2>
+    <p>Soto Lamongan tanpa topping lengkap ibarat makan tanpa lauk. Inilah susunan topping yang benar untuk sajian maksimal:</p>
+    <ul>
+      <li>🍗 Suwiran ayam kampung</li>
+      <li>🥚 Telur rebus, belah dua</li>
+      <li>🌿 Tauge pendek, seduh sebentar dengan air panas</li>
+      <li>🌿 Seledri dan daun bawang cincang halus</li>
+      <li>🍋 Perasan jeruk nipis</li>
+      <li>🌶️ Sambal rawit hijau atau merah</li>
+      <li>🔥 Koya secukupnya di atas (jangan pelit!)</li>
+    </ul>
+
+    <blockquote>"Koya adalah jiwa dari Soto Lamongan. Tanpa koya, itu hanya soto biasa. Dengan koya, itu menjadi pengalaman."</blockquote>
+
+    <div class="article-cta-box">
+      <h3>Sudah Coba Resepnya? Bagikan Hasilmu!</h3>
+      <p>Tag kami di Instagram @dapurnusantara dengan foto masakanmu. Hasil terbaik akan kami tampilkan di halaman utama website!</p>
+      <a href="#" class="btn-primary">📸 Ikuti Kami di Instagram →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 2: NASI GORENG SPESIAL
+// ============================================================
+{
+  title: "Nasi Goreng Spesial Resto dengan 7 Rahasia yang Tidak Pernah Diajarkan di Mana Pun",
+  category: "Nasi",
+  author: "Dewi Rahayu",
+  date: "22 April 2025",
+  readTime: "10 menit",
+  rating: "4.8",
+  ratingCount: "623",
+  img: "https://images.unsplash.com/photo-1559847844-5315695dadae?w=1200&q=80",
+  imgAlt: "Nasi goreng spesial dengan telur mata sapi dan kerupuk",
+  content: `
+    <h2>Kenapa Nasi Goreng Rumahan Tidak Bisa Menyamai Nasi Goreng Resto?</h2>
+    <p>Kamu sudah mencoba berbagai resep nasi goreng. Sudah pakai kecap manis terbaik, ayam yang bagus, bumbu yang lengkap. Tapi hasilnya tetap saja berbeda dengan nasi goreng warung atau restoran favoritmu. Ada yang mengganjal — sesuatu yang tidak bisa kamu jelaskan dengan kata-kata.</p>
+    <p>Setelah berbicara langsung dengan beberapa chef profesional dan penjual nasi goreng terbaik di Jakarta dan Surabaya, akhirnya saya berhasil mengidentifikasi <strong>7 perbedaan fundamental</strong> yang membuat nasi goreng resto terasa begitu berbeda. Dan semuanya bisa kamu terapkan di rumah malam ini juga.</p>
+
+    <h2>7 Rahasia Nasi Goreng Level Restoran</h2>
+    
+    <h3>1. Nasi yang Sudah Dingin dan Kering (Wajib!)</h3>
+    <p>Ini adalah aturan nomor satu yang tidak bisa dikompromikan. Nasi untuk nasi goreng <strong>harus nasi sisa kemarin</strong> yang sudah disimpan semalam di kulkas tanpa ditutup rapat. Nasi yang baru matang mengandung terlalu banyak uap air — ketika kena panas wajan, uap itu keluar dan membuat nasi goreng menggumpal dan lembek.</p>
+    <p>Nasi dingin yang sudah kering akan terpisah butir demi butir ketika digoreng, menghasilkan tekstur yang airy dan sedikit renyah di luar.</p>
+
+    <h3>2. Api Sebesar Mungkin (Wok Hei)</h3>
+    <p>Alasan terbesar mengapa nasi goreng restoran berbeda adalah <strong>wok hei</strong> — "napas wajan" dalam bahasa Kanton. Ini adalah rasa sedikit gosong-karamel yang muncul ketika makanan dimasak pada suhu sangat tinggi dalam waktu sangat singkat. Restoran menggunakan kompor industrial dengan api besar luar biasa.</p>
+    <p>Di rumah, kamu bisa mendekatinya dengan: gunakan wajan besi (bukan anti lengket), panaskan wajan sampai benar-benar panas sebelum memasukkan minyak, dan <strong>jangan masak lebih dari 2 porsi sekaligus</strong>.</p>
+
+    <h3>3. Urutan Bahan yang Tepat</h3>
+    <p>Banyak yang salah di sini. Urutan yang benar adalah: <strong>minyak panas → aromatics (bawang, cabai) → protein → telur dikocok ke pinggiran → nasi → kecap dan bumbu → sayuran → daun bawang terakhir</strong>. Jangan pernah memasukkan kecap di awal karena akan hangus sebelum nasi matang.</p>
+
+    <h3>4. Gunakan Dua Jenis Kecap</h3>
+    <p>Nasi goreng terbaik menggunakan kombinasi <strong>kecap manis</strong> (untuk warna dan manis) dan <strong>kecap asin/saus tiram</strong> (untuk umami dan kedalaman rasa). Hanya kecap manis saja akan membuat nasi goreng terasa satu dimensi — manis tanpa kedalaman.</p>
+
+    <h3>5. Telur Harus Setengah Matang Terlebih Dahulu</h3>
+    <p>Jangan kocok telur dan aduk-aduk sampai hancur di awal. Dorong nasi ke pinggir wajan, masukkan telur, biarkan bagian bawahnya set terlebih dahulu, baru aduk cepat. Hasilnya: serpihan telur yang masih sedikit creamy dan lembut, bukan telur yang kering dan hancur.</p>
+
+    <h3>6. Minyak yang Cukup (Tapi Tidak Berlebihan)</h3>
+    <p>Restoran tidak pelit minyak. Nasi goreng yang kurang minyak akan lengket, menggumpal, dan terasa berat di lidah. Untuk 2 porsi, gunakan minimal 3–4 sdm minyak. Jangan khawatir soal kalori — ini makanan untuk dinikmati, bukan dihitung.</p>
+
+    <h3>7. Selesai Memasak dalam 5 Menit</h3>
+    <p>Ini paradoksnya: semakin cepat nasi goreng selesai, semakin enak. Seluruh proses dari bumbu masuk hingga sajian selesai harusnya tidak lebih dari 5 menit. Memasak terlalu lama membuat nasi kering, telur hancur, dan sayuran layu. <strong>Speed is flavor.</strong></p>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🍚</div>
+        <h3>Nasi Goreng Spesial Level Restoran</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">10 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">5 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">2 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>3 piring nasi putih (sisa kemarin, dingin)</li>
+            <li>2 butir telur ayam</li>
+            <li>100g ayam/udang/bakso (opsional)</li>
+            <li>3 sdm kecap manis</li>
+            <li>1 sdm saus tiram</li>
+            <li>1 sdt kecap asin</li>
+            <li>4 sdm minyak sayur/minyak wijen</li>
+            <li>2 batang daun bawang, iris tipis</li>
+            <li>50g kol/sawi, potong kasar</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Cincang</h4>
+          <ul>
+            <li>6 siung bawang merah, iris halus</li>
+            <li>4 siung bawang putih, cincang</li>
+            <li>3–5 cabai merah/hijau, iris serong</li>
+            <li>1 sdt terasi bakar (rahasia!)</li>
+            <li>½ sdt merica bubuk</li>
+            <li>Garam secukupnya</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Panaskan wajan besi di api besar selama 2 menit hingga benar-benar panas (tes: teteskan air — harus langsung menguap).</li>
+            <li>Masukkan minyak, langsung masukkan bawang merah, bawang putih, dan cabai. Aduk cepat 30 detik.</li>
+            <li>Masukkan protein pilihan, aduk 1 menit.</li>
+            <li>Geser semua bahan ke pinggir. Masukkan terasi bakar, hancurkan dan aduk dengan minyak di tengah.</li>
+            <li>Dorong lagi ke pinggir, pecahkan 2 telur di tengah. Biarkan 10 detik, aduk setengah matang.</li>
+            <li>Masukkan nasi. Aduk cepat dan kuat, hancurkan gumpalan nasi dengan spatula.</li>
+            <li>Tambahkan kecap manis, saus tiram, kecap asin, merica. Aduk rata, masak 1 menit lagi.</li>
+            <li>Masukkan sayuran dan daun bawang. Aduk 30 detik. Matikan api. Sajikan segera.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Punya Pertanyaan tentang Resep Ini?</h3>
+      <p>Tinggalkan komentar di bawah atau hubungi kami. Kami membaca dan membalas setiap pertanyaan — biasanya dalam 24 jam.</p>
+      <a href="#" class="btn-primary">💬 Tanya di Kolom Komentar →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 3: AYAM BAKAR KECAP MADU
+// ============================================================
+{
+  title: "Ayam Bakar Kecap Madu yang Meresap hingga ke Tulang — Anti Gosong, Anti Hambar",
+  category: "Ayam",
+  author: "Budi Santoso",
+  date: "20 April 2025",
+  readTime: "11 menit",
+  rating: "4.9",
+  ratingCount: "391",
+  img: "https://images.unsplash.com/photo-1588166524941-3bf61a9c41db?w=1200&q=80",
+  imgAlt: "Ayam bakar kecap madu dengan olesan mengkilap dan garnish",
+  content: `
+    <h2>Masalah Utama Ayam Bakar Rumahan</h2>
+    <p>Ayam bakar adalah masakan yang terlihat simpel tapi ternyata menyimpan banyak jebakan. Kamu pasti pernah mengalaminya: bumbu gosong di luar tapi daging di dalam masih mentah dan tawar. Atau sebaliknya, ayam sudah matang tapi bumbu tidak meresap, hanya menempel tipis di permukaan.</p>
+    <p>Setelah banyak bereksperimen, saya menemukan bahwa kunci dari ayam bakar yang sempurna ada pada <strong>tiga fase</strong>: marinasi yang benar, pra-memasak sebelum dibakar, dan teknik memanggang yang tepat.</p>
+
+    <h2>Mengapa Harus Direbus Dulu Sebelum Dibakar?</h2>
+    <p>Ini adalah rahasia yang biasanya tidak diungkap dalam resep-resep online. Sebelum dibakar, ayam sebaiknya <strong>direbus atau dikukus setengah matang</strong> dalam bumbu selama 20–30 menit. Ini memberikan tiga keuntungan sekaligus:</p>
+    <ul>
+      <li>Bumbu meresap jauh lebih dalam ke dalam serat daging</li>
+      <li>Waktu memanggang bisa jauh lebih singkat sehingga kulit tidak keburu gosong</li>
+      <li>Daging dijamin matang sempurna hingga ke tulang</li>
+    </ul>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🍗</div>
+        <h3>Ayam Bakar Kecap Madu</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Marinasi</div><div class="recipe-info-val">2 jam</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">45 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">4 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>1 ekor ayam, potong 8 bagian</li>
+            <li>4 sdm kecap manis</li>
+            <li>2 sdm madu murni</li>
+            <li>2 sdm saus tiram</li>
+            <li>1 sdm minyak wijen</li>
+            <li>Air perasan 1 buah jeruk nipis</li>
+            <li>Garam dan merica secukupnya</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Halus</h4>
+          <ul>
+            <li>8 butir bawang merah</li>
+            <li>5 siung bawang putih</li>
+            <li>3 cm jahe</li>
+            <li>3 cm lengkuas</li>
+            <li>2 batang serai bagian putihnya</li>
+            <li>3 cabai merah besar (opsional)</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Campurkan bumbu halus dengan kecap manis, madu, saus tiram, minyak wijen, jeruk nipis, garam, dan merica.</li>
+            <li>Lumuri ayam dengan bumbu secara merata. Buat sayatan di daging agar bumbu lebih meresap. Marinasi minimal 2 jam (semalaman lebih baik).</li>
+            <li>Pindahkan ayam beserta semua bumbu ke panci. Tambahkan 200ml air. Masak dengan api sedang 20–25 menit hingga setengah matang dan bumbu meresap.</li>
+            <li>Angkat ayam, sisihkan sisa bumbu kuah untuk olesan.</li>
+            <li>Bakar ayam di atas bara arang atau grill pan panas. Oles dengan sisa bumbu setiap 3–5 menit.</li>
+            <li>Bakar 10–15 menit sambil dibolak-balik hingga warna kecoklatan mengkilap dan ada bekas garis panggang yang cantik.</li>
+            <li>Sajikan dengan lalapan, sambal terasi, dan nasi putih hangat.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <div class="tip-box">
+      <div class="tip-box-title">💡 Tip Pro: Olesan Terakhir</div>
+      <p>Pada 2 menit terakhir memanggang, oles ayam dengan campuran 1 sdm madu + 1 sdm kecap manis. Ini menciptakan lapisan glossy yang cantik dan rasa karamel ringan di permukaan. Inilah tampilan "mengkilap" yang sering kamu lihat di foto-foto ayam bakar restoran.</p>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Ingin Resep Ayam Lainnya?</h3>
+      <p>Kami punya 40+ resep ayam yang sudah diuji dan disukai ribuan pembaca. Mulai dari ayam goreng crispy, ayam rica-rica, hingga ayam geprek sambal bawang.</p>
+      <a href="#" class="btn-primary">🍗 Jelajahi Semua Resep Ayam →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 4: MIE GORENG JAWA
+// ============================================================
+{
+  title: "Mie Goreng Jawa Asli: Bedanya dengan Mie Goreng Biasa dan Kenapa Rasa Ini Tidak Terlupakan",
+  category: "Mie & Pasta",
+  author: "Sari Wulandari",
+  date: "18 April 2025",
+  readTime: "9 menit",
+  rating: "4.8",
+  ratingCount: "278",
+  img: "https://images.unsplash.com/photo-1569050467447-ce54b3bbc37d?w=1200&q=80",
+  imgAlt: "Mie goreng Jawa dengan topping telur dan sayuran",
+  content: `
+    <h2>Ada Sebuah Warung Mie di Pinggir Rel Kereta di Yogyakarta</h2>
+    <p>Warung itu tidak punya nama. Hanya sebuah gerobak kayu dengan atap terpal biru, diterangi lampu bohlam kuning 25 watt. Tapi antriannya tidak pernah sepi dari pukul tujuh malam hingga tengah malam. Orang-orang rela menunggu 30 menit demi sepiring mie goreng yang harganya tidak sampai dua puluh ribu rupiah.</p>
+    <p>Saya sempat berbincang dengan Pak Slamet, sang penjual, tentang apa yang membuatnya berbeda. Jawabannya sederhana tapi mengejutkan: <strong>"Petis dan kecap, Mbak. Itu saja bedanya."</strong></p>
+    <p>Ternyata itulah inti dari Mie Goreng Jawa yang autentik — penggunaan petis udang yang memberikan rasa umami gelap dan sedikit manis-asin yang sangat khas, berbeda dari mie goreng Betawi atau Tionghoa yang menggunakan saus kedelai atau terasi.</p>
+
+    <h2>Apa Itu Petis dan Mengapa Ia Penting?</h2>
+    <p>Petis adalah pasta fermentasi yang dibuat dari sisa rebusan udang atau ikan yang dimasak lama hingga mengental dan menjadi pasta berwarna hitam pekat. Rasanya kompleks: sedikit manis, sedikit asin, kaya umami, dengan aroma laut yang dalam.</p>
+    <p>Dalam mie goreng Jawa, petis memberikan <strong>lapisan rasa ke-3</strong> yang tidak bisa digantikan oleh bumbu lain. Kamu bisa menemukan petis udang di pasar tradisional atau toko online dengan mudah.</p>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🍜</div>
+        <h3>Mie Goreng Jawa Autentik ala Pak Slamet</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">15 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">10 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">2 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>200g mie kuning segar (atau 150g mie kering, rebus hingga al dente)</li>
+            <li>2 butir telur</li>
+            <li>100g kol, potong kasar</li>
+            <li>1 batang daun bawang</li>
+            <li>50g tauge</li>
+            <li>2 sdm kecap manis</li>
+            <li>1 sdt petis udang (ini WAJIB)</li>
+            <li>1 sdt saus tiram</li>
+            <li>3 sdm minyak goreng</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Ulek/Iris</h4>
+          <ul>
+            <li>5 butir bawang merah, iris tipis</li>
+            <li>3 siung bawang putih, geprek cincang</li>
+            <li>3 cabai rawit + 2 cabai merah besar</li>
+            <li>½ sdt garam</li>
+            <li>¼ sdt merica bubuk</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Panaskan wajan di api besar. Tambahkan minyak.</li>
+            <li>Tumis bawang merah, bawang putih, dan cabai hingga layu dan harum (sekitar 2 menit).</li>
+            <li>Masukkan telur, aduk setengah matang.</li>
+            <li>Masukkan mie, aduk rata dengan bumbu. Tambahkan sedikit air (2–3 sdm) jika mie terlalu kering.</li>
+            <li>Tambahkan kecap manis, petis, saus tiram, garam, dan merica. Aduk kuat dan cepat.</li>
+            <li>Masukkan kol, tauge, dan daun bawang. Aduk 30 detik. Matikan api.</li>
+            <li>Sajikan dengan kerupuk, acar timun, dan bawang goreng.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Temukan Lebih Banyak Resep Mie Nusantara</h3>
+      <p>Dari Mie Aceh yang pedas menggelegar, Mie Kocok Bandung yang gurih, hingga Bakmi Godog Yogyakarta yang lembut — semua ada di sini.</p>
+      <a href="#" class="btn-primary">🍜 Jelajahi Resep Mie Nusantara →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 5: CARA MENUMIS BUMBU
+// ============================================================
+{
+  title: "Cara Menumis Bumbu yang Benar: 5 Kesalahan Fatal yang Merusak Cita Rasa Masakan",
+  category: "Tips Memasak",
+  author: "Dewi Rahayu",
+  date: "15 April 2025",
+  readTime: "8 menit",
+  rating: "4.7",
+  ratingCount: "334",
+  img: "https://images.unsplash.com/photo-1607877361964-d8a3d2ef77c2?w=1200&q=80",
+  imgAlt: "Bumbu bawang dan rempah sedang ditumis dalam wajan",
+  content: `
+    <h2>Dapur Masakan Indonesia: Semuanya Dimulai dari Tumisan</h2>
+    <p>Hampir semua masakan Indonesia — dari rendang, opor, gulai, soto, tumis, hingga sambal — dimulai dari satu proses yang sama: <strong>menumis bumbu</strong>. Ini adalah fondasi dari segala rasa. Dan kalau kamu melakukannya dengan salah, tidak ada bahan mahal atau teknik mewah yang bisa menyelamatkan masakanmu.</p>
+    <p>Berikut adalah 5 kesalahan paling umum yang sering dilakukan — dan cara memperbaikinya.</p>
+
+    <h2>Kesalahan #1: Minyak Belum Cukup Panas</h2>
+    <p>Bumbu yang dimasukkan ke minyak yang belum cukup panas akan <strong>merebus dirinya sendiri</strong> bukan menggoreng. Hasilnya: bumbu berair, tidak harum, dan proses menjadi lebih lama. Cara mengetes minyak sudah cukup panas: masukkan sedikit bawang — jika langsung mendesis dan berbunyi, minyak sudah siap. Jika diam saja, tunggu dulu.</p>
+
+    <h2>Kesalahan #2: Terlalu Banyak Bahan Sekaligus</h2>
+    <p>Wajan yang terlalu penuh membuat suhu turun drastis dan bumbu kembali "merebus" alih-alih menggoreng. Untuk dapur rumah, batasi bumbu yang ditumis sesuai kapasitas wajan — jangan lebih dari setengah penuh. Jika perlu, bagi dalam dua batch.</p>
+
+    <h2>Kesalahan #3: Tidak Sabaran — Api Terlalu Besar</h2>
+    <p>Paradoks: bumbu butuh api <em>cukup besar</em> agar menggoreng, tapi tidak boleh terlalu besar agar tidak gosong sebelum matang sempurna. Api sedang-besar adalah sweet spot yang tepat. Tanda bumbu sudah matang: <strong>bau langu bawang mentah hilang, digantikan aroma harum yang manis dan dalam</strong>. Ini butuh waktu 8–15 menit, tergantung jumlah bumbu.</p>
+
+    <h2>Kesalahan #4: Tidak Menambahkan Sedikit Air saat Bumbu Mulai Gosong</h2>
+    <p>Ketika bumbu mulai kecoklatan dan mulai menempel di dasar wajan, jangan panik dan langsung matikan api. Tambahkan 1–2 sdm air, aduk kuat, dan lanjutkan menumis. Air itu akan mendeglaze dasar wajan dan membawa semua flavor yang menempel kembali ke dalam bumbu. Chef profesional melakukan ini secara rutin.</p>
+
+    <h2>Kesalahan #5: Memasukkan Bahan Cair Terlalu Cepat</h2>
+    <p>Terlalu terburu-buru memasukkan santan, kaldu, atau air sebelum bumbu benar-benar matang. Hasilnya: masakan terasa seperti rebusan bumbu mentah, bukan masakan yang bumbu matangnya sudah meresap ke cairan. Pastikan bumbu halus sudah <strong>berubah warna, minyak sudah "keluar" dari bumbu, dan aroma sudah berubah menjadi harum</strong> sebelum menambahkan cairan apapun.</p>
+
+    <div class="tip-box">
+      <div class="tip-box-title">💡 Tes Bumbu Matang Sempurna</div>
+      <p>Bumbu yang sudah matang sempurna akan menunjukkan tanda-tanda ini: (1) Warna berubah dari putih/kuning terang menjadi coklat keemasan, (2) Minyak terlihat mulai "keluar" dari bumbu dan menggenangi sisi wajan, (3) Aroma sangat harum dan tidak ada lagi bau mentah, (4) Tekstur lebih padat dan sedikit berminyak. Saat semua ini terjadi, bumbu siap menerima bahan berikutnya.</p>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Kuasai Teknik Dasar Memasak Indonesia</h3>
+      <p>Kami punya seri artikel panduan teknik dasar memasak Indonesia yang komprehensif — dari cara membuat kaldu, teknik menggoreng yang benar, hingga cara membuat sambal yang sempurna.</p>
+      <a href="#" class="btn-primary">📚 Baca Seri Teknik Dasar →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 6: SANTAN TIDAK PECAH
+// ============================================================
+{
+  title: "Rahasia Santan Tidak Pecah saat Dimasak: Teknik Chef Profesional yang Wajib Diketahui",
+  category: "Tips Memasak",
+  author: "Dewi Rahayu",
+  date: "12 April 2025",
+  readTime: "7 menit",
+  rating: "4.8",
+  ratingCount: "289",
+  img: "https://images.unsplash.com/photo-1605522561233-768ad7a8fabf?w=1200&q=80",
+  imgAlt: "Santan kelapa segar dalam wadah putih",
+  content: `
+    <h2>Mengapa Santan Selalu Pecah di Masakan Kita?</h2>
+    <p>Santan yang pecah adalah mimpi buruk masakan berbasis santan. Kuah yang seharusnya creamy dan mulus tiba-tiba terpisah menjadi minyak mengambang di atas cairan yang keruh. Tampilannya tidak menarik, teksturnya berubah, dan rasanya pun ikut terpengaruh.</p>
+    <p>Padahal ini adalah masalah yang sepenuhnya bisa dihindari — jika kamu memahami <strong>ilmu di balik santan</strong>.</p>
+
+    <h2>Memahami Santan: Emulsi yang Rapuh</h2>
+    <p>Santan pada dasarnya adalah <strong>emulsi</strong> — tetesan lemak yang tersebar merata dalam air, distabilkan oleh protein alami dari kelapa. Emulsi ini rapuh dan bisa "pecah" ketika:</p>
+    <ul>
+      <li>Dipanaskan terlalu cepat dengan api besar</li>
+      <li>Diaduk tidak merata atau dibiarkan terlalu lama tanpa diaduk</li>
+      <li>Dicampur dengan bahan asam terlalu awal (jeruk nipis, tomat, asam jawa)</li>
+      <li>Dipanaskan ulang berulang kali dengan cara yang salah</li>
+    </ul>
+
+    <h2>5 Teknik Menjaga Santan Tidak Pecah</h2>
+    
+    <h3>1. Masukkan Santan Setelah Bumbu Benar-benar Matang</h3>
+    <p>Ini yang paling penting. Santan yang masuk ke dalam bumbu mentah atau setengah matang jauh lebih rentan pecah. Pastikan bumbu sudah selesai ditumis, sudah harum, dan minyak sudah keluar sebelum santan masuk.</p>
+
+    <h3>2. Aduk Terus Menerus di Awal</h3>
+    <p>Saat santan baru masuk, aduk terus selama 5–10 menit pertama dengan gerakan memutar dari bawah ke atas. Ini memastikan panas tersebar merata dan emulsi tidak pecah di satu titik yang terlalu panas.</p>
+
+    <h3>3. Jangan Tutup Panci saat Santan Mendidih</h3>
+    <p>Uap yang tidak bisa keluar akan membuat kondensasi air menetes kembali ke santan dalam jumlah besar, mengganggu keseimbangan emulsi. Masak santan dengan panci terbuka selalu.</p>
+
+    <h3>4. Kecilkan Api Setelah Mendidih</h3>
+    <p>Saat santan sudah mendidih, kecilkan api ke level yang hanya membuat santan "bergetar" perlahan — bukan bergejolak. Ini adalah mendidih yang aman untuk santan.</p>
+
+    <h3>5. Tambahkan 1 Lembar Daun Pandan atau Sedikit Garam</h3>
+    <p>Ini adalah trik tradisional yang ternyata ada landasan ilmiahnya. Garam dan daun pandan membantu menstabilkan emulsi santan. Tambahkan sejak awal memasak santan.</p>
+
+    <div class="warn-box">
+      <div class="warn-box-title">⚠️ Santan Sudah Terlanjur Pecah?</div>
+      <p>Tidak perlu panik. Kocok 1 kuning telur dengan sedikit santan dingin, lalu masukkan perlahan ke masakan yang sedang di api kecil sambil diaduk terus. Ini bisa "menyatukan" kembali emulsi yang pecah dalam banyak kasus.</p>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Kuasai Masakan Bersantan Indonesia</h3>
+      <p>Dari opor ayam, gulai kambing, sayur lodeh, hingga kari — semua resep berbasis santan ada di sini dengan panduan anti-gagal.</p>
+      <a href="#" class="btn-primary">🥥 Lihat Resep Bersantan →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 7: 3 BUMBU DASAR
+// ============================================================
+{
+  title: "3 Bumbu Dasar Masakan Indonesia yang Wajib Selalu Tersedia di Kulkas Anda",
+  category: "Panduan",
+  author: "Dewi Rahayu",
+  date: "10 April 2025",
+  readTime: "10 menit",
+  rating: "4.7",
+  ratingCount: "430",
+  img: "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200&q=80",
+  imgAlt: "Tiga jenis bumbu dasar masakan Indonesia dalam mangkuk",
+  content: `
+    <h2>Masak Setiap Hari Tanpa Repot: Rahasia Para Ibu Tradisional</h2>
+    <p>Pernah bertanya-tanya bagaimana ibu atau nenek bisa menyajikan masakan yang berbeda-beda setiap hari dengan sangat cepat, meskipun bumbu masakannya terasa selalu "dalam" dan matang sempurna?</p>
+    <p>Jawabannya: <strong>bumbu dasar siap pakai di kulkas</strong>. Di dapur-dapur tradisional Indonesia, bukan rahasia bahwa ibu-ibu selalu menyimpan stok bumbu dasar yang dibuat dalam jumlah banyak dan bisa digunakan untuk berbagai masakan sepanjang minggu.</p>
+    <p>Ada tiga jenis bumbu dasar yang jika kamu kuasai, kamu bisa memasak hampir semua masakan Indonesia tanpa perlu menghaluskan bumbu dari nol setiap hari.</p>
+
+    <h2>Bumbu Dasar #1: Bumbu Putih</h2>
+    <p>Ini adalah bumbu paling serbaguna. Tanpa kunyit, tanpa cabai, warnanya putih kekuningan. Digunakan untuk: opor ayam, lodeh, garang asem, soto bening, capcay, nasi goreng putih.</p>
+    <ul>
+      <li>10 butir bawang merah</li>
+      <li>6 siung bawang putih</li>
+      <li>3 butir kemiri, sangrai</li>
+      <li>3 cm jahe</li>
+      <li>2 cm lengkuas</li>
+      <li>1 sdt ketumbar</li>
+      <li>Garam secukupnya</li>
+    </ul>
+    <p>Cara simpan: tumis dengan sedikit minyak hingga harum, dinginkan, simpan dalam wadah kaca tertutup di kulkas. Tahan 1 minggu.</p>
+
+    <h2>Bumbu Dasar #2: Bumbu Kuning</h2>
+    <p>Dengan tambahan kunyit dan kemiri ekstra. Digunakan untuk: nasi kuning, gulai, kari, semur kuning, perkedel.</p>
+    <ul>
+      <li>Semua bahan bumbu putih +</li>
+      <li>3 cm kunyit segar, bakar sebentar</li>
+      <li>1 sdt jintan (opsional)</li>
+      <li>½ sdt kunyit bubuk (untuk warna lebih cantik)</li>
+    </ul>
+
+    <h2>Bumbu Dasar #3: Bumbu Merah</h2>
+    <p>Satu-satunya bumbu yang menggunakan cabai. Digunakan untuk: rendang, balado, sambal goreng, pepes, ayam rica-rica, oseng-oseng pedas.</p>
+    <ul>
+      <li>Semua bahan bumbu kuning +</li>
+      <li>150–200g cabai merah keriting (sesuai selera pedas)</li>
+      <li>5 buah cabai merah besar (untuk volume dan warna)</li>
+      <li>2 buah tomat merah</li>
+    </ul>
+
+    <div class="tip-box">
+      <div class="tip-box-title">💡 Tips Batch Cooking Bumbu</div>
+      <p>Setiap akhir pekan, luangkan 45 menit untuk membuat stok ketiga bumbu dasar ini. Gunakan blender dengan sedikit minyak, tumis masing-masing bumbu hingga matang, simpan terpisah dalam wadah kaca. Senin hingga Jumat, kamu bisa masak berbeda-beda setiap hari dalam waktu kurang dari 20 menit.</p>
+    </div>
+
+    <h2>Panduan Penggunaan Cepat</h2>
+    <ul>
+      <li>🍗 Opor Ayam → 4 sdm Bumbu Putih + santan + ayam</li>
+      <li>🍚 Nasi Kuning → 3 sdm Bumbu Kuning + santan + beras</li>
+      <li>🥚 Telur Balado → 4 sdm Bumbu Merah + telur goreng + tomat</li>
+      <li>🐟 Ikan Gulai → 5 sdm Bumbu Kuning + santan + ikan</li>
+      <li>🍳 Tumis Daging → 3 sdm Bumbu Merah + daging + kecap</li>
+    </ul>
+
+    <div class="article-cta-box">
+      <h3>Download Panduan Bumbu Dasar Lengkap (PDF Gratis)</h3>
+      <p>Kami siapkan panduan lengkap dalam format PDF yang bisa kamu cetak dan tempel di dapur. Berisi tabel bumbu, resep dasar, dan jadwal batch cooking mingguan.</p>
+      <a href="#" class="btn-primary">📥 Download PDF Gratis →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 8: TUMIS KANGKUNG BELACAN
+// ============================================================
+{
+  title: "Tumis Kangkung Belacan (Terasi) yang Wangi, Pedas, dan Siap dalam 10 Menit",
+  category: "Sayuran & Cepat",
+  author: "Sari Wulandari",
+  date: "8 April 2025",
+  readTime: "6 menit",
+  rating: "4.8",
+  ratingCount: "215",
+  img: "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?w=1200&q=80",
+  imgAlt: "Tumis kangkung belacan yang masih segar kehijauan dalam wajan",
+  content: `
+    <h2>Kenapa Tumis Kangkungmu Selalu Berair dan Layu?</h2>
+    <p>Kangkung adalah sayuran yang paling mudah ditumis — tapi juga yang paling sering gagal. Hasilnya sering berair, layu kecoklatan, dan bumbu tidak menempel. Padahal kangkung tumis yang bagus seharusnya hijau segar, sedikit masih crunchy, dan bumbu menempel di setiap daun.</p>
+    <p>Rahasianya ada pada <strong>suhu, waktu, dan urutan</strong>. Kangkung dimasak dalam waktu yang sangat singkat — lebih lama dari itu, sayuran mulai mengeluarkan air dan menjadi lembek.</p>
+
+    <h2>Teknik Wajan Panas: Tidak Boleh Ditawar</h2>
+    <p>Satu-satunya cara memasak tumisan sayuran yang benar adalah dengan <strong>wajan yang sudah benar-benar panas</strong> sebelum bahan apapun masuk. Masukkan minyak ke wajan dingin, baru panaskan — hasilnya tidak akan sama.</p>
+    <p>Tes sederhana: percikkan beberapa tetes air ke wajan. Jika langsung menguap dalam 1 detik, wajan sudah siap. Baru masukkan minyak, tunggu 10 detik, masukkan bumbu.</p>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🥬</div>
+        <h3>Tumis Kangkung Belacan</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">5 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">5 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">3–4 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Sangat Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>2 ikat kangkung segar (~400g), petik daun & batang mudanya</li>
+            <li>1 sdt terasi/belacan, bakar sebentar</li>
+            <li>5 butir bawang merah, iris tipis</li>
+            <li>3 siung bawang putih, geprek kasar</li>
+            <li>5 cabai rawit merah, biarkan utuh atau belah</li>
+            <li>2 cabai merah besar, iris serong</li>
+            <li>1 sdm saus tiram</li>
+            <li>½ sdt garam, ½ sdt gula</li>
+            <li>2–3 sdm minyak goreng</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Panaskan wajan besi/wok di api besar hingga benar-benar panas (2 menit).</li>
+            <li>Masukkan minyak. Setelah 10 detik, masukkan bawang merah, bawang putih, dan cabai sekaligus. Aduk cepat 30 detik.</li>
+            <li>Hancurkan dan aduk terasi bakar ke dalam tumisan bumbu. 15 detik.</li>
+            <li>Masukkan kangkung SEKALIGUS (jangan bertahap). Aduk cepat dan kuat. Tambahkan saus tiram, garam, gula.</li>
+            <li>Aduk terus selama maksimal 2 menit atau hingga kangkung baru mulai layu tapi masih segar kehijau-hijauan.</li>
+            <li>Matikan api. Sajikan SEGERA — jangan ditunda karena panas sisa akan terus memasaknya.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <div class="warn-box">
+      <div class="warn-box-title">⚠️ Jangan Pernah Tutup Wajan!</div>
+      <p>Menutup wajan saat menumis kangkung adalah kesalahan fatal. Uap yang terperangkap akan membuat kangkung memasak dalam uapnya sendiri, mengeluarkan banyak air, dan menjadi layu kecoklatan dalam hitungan detik. Tumis kangkung selalu dengan wajan terbuka dan api besar.</p>
+    </div>
+
+    <div class="article-cta-box">
+      <h3>Lebih Banyak Resep Tumis Cepat</h3>
+      <p>Tumis buncis teri, tumis sawi putih cumi, tumis tahu tauge — semua bisa selesai dalam 10 menit dengan teknik yang benar. Cek koleksi resep tumis kami.</p>
+      <a href="#" class="btn-primary">🥦 Lihat Semua Resep Tumis →</a>
+    </div>
+  `
+},
+
+// ============================================================
+// ARTICLE 9: TELUR BALADO
+// ============================================================
+{
+  title: "Telur Balado yang Meledak di Mulut: Kombinasi Pedas-Gurih yang Membuatnya Jadi Lauk Favorit Semua Usia",
+  category: "Cepat & Mudah",
+  author: "Budi Santoso",
+  date: "5 April 2025",
+  readTime: "8 menit",
+  rating: "4.9",
+  ratingCount: "489",
+  img: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=1200&q=80",
+  imgAlt: "Telur balado dengan saus merah yang menggugah selera",
+  content: `
+    <h2>Lauk Sederhana yang Tidak Pernah Mengecewakan</h2>
+    <p>Ada lauk-lauk tertentu yang tidak peduli seberapa mewah menu makan malammu — begitu telur balado ada di meja, selalu ia yang pertama habis. Ini bukan kebetulan. Telur balado memiliki kombinasi rasa yang hampir sempurna secara ilmiah: umami dari telur goreng, asam segar dari tomat, pedas dari cabai, dan gurih manis dari bumbu yang karamelisasi di api panas.</p>
+    <p>Tapi ada perbedaan besar antara telur balado yang biasa-biasa saja dan yang benar-benar <em>luar biasa</em>. Perbedaan itu ada di dua hal: cara menggoreng telur dan cara membuat sambal balado.</p>
+
+    <h2>Teknik Menggoreng Telur untuk Balado</h2>
+    <p>Telur untuk balado tidak digoreng seperti telur biasa. Agar sambal balado bisa menempel sempurna, telur perlu digoreng hingga kulitnya <strong>sedikit berkerut dan berpori</strong>. Caranya:</p>
+    <ul>
+      <li>Gunakan minyak yang cukup banyak (minimal 3 cm tingginya di wajan)</li>
+      <li>Minyak harus panas sebelum telur masuk</li>
+      <li>Goreng dengan api sedang-besar, sesekali siram bagian atas telur dengan minyak panas menggunakan sendok</li>
+      <li>Goreng hingga permukaan luar berkulit kecoklatan ringan dan sedikit bergelombang</li>
+    </ul>
+    <p>Permukaan yang berpori inilah yang akan "menangkap" sambal balado dan membuatnya menempel, bukan mengalir turun.</p>
+
+    <div class="recipe-card">
+      <div class="recipe-card-head">
+        <div class="recipe-icon">🥚</div>
+        <h3>Telur Balado Sempurna</h3>
+      </div>
+      <div class="recipe-info-bar">
+        <div class="recipe-info-item"><div class="recipe-info-label">Persiapan</div><div class="recipe-info-val">5 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Memasak</div><div class="recipe-info-val">20 mnt</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Porsi</div><div class="recipe-info-val">4 org</div></div>
+        <div class="recipe-info-item"><div class="recipe-info-label">Tingkat</div><div class="recipe-info-val">Mudah</div></div>
+      </div>
+      <div class="recipe-body">
+        <div class="recipe-section">
+          <h4>🛒 Bahan-bahan</h4>
+          <ul>
+            <li>6 butir telur ayam, rebus hingga matang, kupas</li>
+            <li>Minyak goreng secukupnya untuk menggoreng telur</li>
+            <li>2 buah tomat merah, potong kasar</li>
+            <li>3 lembar daun jeruk</li>
+            <li>1 batang serai, memarkan</li>
+            <li>1 sdt gula pasir</li>
+            <li>1 sdt garam</li>
+            <li>Sedikit kaldu bubuk (opsional)</li>
+          </ul>
+          <h4 style="margin-top:16px;">🌶️ Bumbu Halus Balado</h4>
+          <ul>
+            <li>8 buah cabai merah besar (kurangi untuk less spicy)</li>
+            <li>5 buah cabai merah keriting</li>
+            <li>3–5 cabai rawit merah (sesuai selera)</li>
+            <li>6 butir bawang merah</li>
+            <li>4 siung bawang putih</li>
+            <li>2 buah tomat merah</li>
+          </ul>
+        </div>
+        <div class="recipe-section">
+          <h4>📝 Langkah Memasak</h4>
+          <ol>
+            <li>Goreng telur rebus yang sudah dikupas dalam minyak panas (api sedang-besar) sambil sesekali disiram minyak panas, hingga kulitnya berkerut kecoklatan. Tiriskan.</li>
+            <li>Sisakan 3 sdm minyak bekas menggoreng. Tumis bumbu halus bersama daun jeruk dan serai.</li>
+            <li>Aduk terus bumbu dengan api sedang-besar selama 10 menit hingga benar-benar matang, berwarna merah gelap, dan minyak mulai keluar dari bumbu.</li>
+            <li>Masukkan tomat potong. Aduk hingga layu dan menyatu (5 menit).</li>
+            <li>Masukkan telur goreng. Aduk rata agar bumbu menyelimuti semua permukaan telur. Masak 3 menit lagi.</li>
+            <li>Tambahkan gula, garam, kaldu bubuk. Koreksi rasa. Sajikan.</li>
+          </ol>
+        </div>
+      </div>
+      <button class="recipe-print-btn">🖨️ Cetak Resep Ini</button>
+    </div>
+
+    <h2>Variasi Telur Balado yang Wajib Dicoba</h2>
+    <ul>
+      <li><strong>Telur Balado Hijau:</strong> Ganti cabai merah dengan cabai hijau keriting + cabai rawit hijau. Rasa lebih segar dan pedas berbeda.</li>
+      <li><strong>Balado Tahu Telur:</strong> Tambahkan tahu goreng ke dalam sambal balado yang sama. Tahu menyerap bumbu dengan sangat baik.</li>
+      <li><strong>Telur Balado Teri:</strong> Goreng segenggam teri medan bersama telur, masak bersama dalam sambal balado untuk rasa yang lebih kompleks.</li>
+    </ul>
+
+    <blockquote>"Masakan sederhana yang dimasak dengan benar selalu mengalahkan masakan rumit yang dikerjakan setengah-setengah." — Filosofi Dapur Nusantara</blockquote>
+
+    <div class="article-cta-box">
+      <h3>Sudah Coba? Bagikan Rating Kamu!</h3>
+      <p>Gulir ke bawah untuk memberikan rating bintang dan komentar. Setiap feedback sangat berarti untuk membantu kami menyempurnakan resep ini bagi pembaca lainnya.</p>
+      <a href="#" class="btn-primary">⭐ Beri Rating Resep Ini →</a>
+    </div>
+  `
+}
+
+]; // end articles array
+
+// ============================================================
+// NAVIGATION FUNCTIONS
+// ============================================================
+
+function openArticle(index) {
+  const art = articles[index];
+  const overlay = document.getElementById('article-overlay');
+  const content = document.getElementById('article-content');
+  document.getElementById('overlayBreadcrumb').textContent = 'Beranda / ' + art.category;
+
+  // Related articles (random 3 excluding current)
+  const others = articles.filter((_, i) => i !== index).slice(0, 3);
+  const relatedHTML = others.map(r => `
+    <div class="related-card">
+      <img src="${r.img}" alt="${r.title}" loading="lazy">
+      <div class="related-card-body">
+        <span>${r.category}</span>
+        <h4><a href="#" onclick="openArticle(${articles.indexOf(r)}); return false;">${r.title}</a></h4>
+      </div>
+    </div>
+  `).join('');
+
+  content.innerHTML = `
+    <div class="article-hero">
+      <div class="article-hero-inner">
+        <div class="breadcrumb">
+          <a href="#" onclick="closeArticle(); return false;">🏠 Beranda</a>
+          <span class="breadcrumb-sep">›</span>
+          <a href="#">${art.category}</a>
+          <span class="breadcrumb-sep">›</span>
+          <span>${art.title.substring(0,50)}…</span>
+        </div>
+        <div class="article-hero-meta" style="margin-top:16px;">
+          <span class="article-cat">${art.category}</span>
+          <span class="stars">★★★★★</span>
+          <span class="rating">${art.rating}/5 (${art.ratingCount} ulasan)</span>
+        </div>
+        <h1>${art.title}</h1>
+        <div class="article-meta" style="color:rgba(255,255,255,0.65);">
+          <span>👤 ${art.author}</span>
+          <span>📅 ${art.date}</span>
+          <span>⏱ ${art.readTime} baca</span>
+        </div>
+        <div class="article-hero-img">
+          <img src="${art.img}" alt="${art.imgAlt}" loading="lazy">
+        </div>
+      </div>
+    </div>
+
+    <div class="article-body-wrap">
+      <div class="article-content">
+
+        <!-- AD TOP OF ARTICLE -->
+        <div class="ad-placeholder" style="margin-bottom:28px; min-height:90px; display:flex; align-items:center; justify-content:center;">
+          📢 <strong>Iklan</strong> — Google AdSense In-Article 728×90
+        </div>
+
+        <div class="prose">
+          ${art.content}
+        </div>
+
+        <!-- AUTHOR BOX -->
+        <div class="author-box">
+          <div class="author-avatar">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=200&q=80" alt="${art.author}">
+          </div>
+          <div class="author-info">
+            <h4>${art.author}</h4>
+            <p>Food writer dan pecinta masakan Indonesia. Sudah 10+ tahun mendalami dan mendokumentasikan resep masakan Nusantara dari berbagai daerah. Percaya bahwa setiap resep menyimpan sejarah dan cerita yang layak disampaikan.</p>
+          </div>
+        </div>
+
+        <!-- AD BOTTOM OF ARTICLE -->
+        <div class="ad-placeholder" style="margin:32px 0; min-height:250px; display:flex; align-items:center; justify-content:center; flex-direction:column; gap:8px;">
+          📢 <strong>Iklan</strong> — Google AdSense Display 336×280
+        </div>
+
+        <!-- RELATED POSTS -->
+        <div class="related-posts">
+          <h2>Resep yang Mungkin Kamu Suka</h2>
+          <div class="related-grid">
+            ${relatedHTML}
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ARTICLE SIDEBAR -->
+      <aside class="sidebar">
+        <!-- AD SIDEBAR -->
+        <div class="ad-placeholder ad-placeholder-lg">
+          📢 Google AdSense<br><strong>300×250</strong><br>Sidebar
+        </div>
+
+        <!-- NEWSLETTER -->
+        <div class="newsletter-widget">
+          <h3>📩 Resep Baru Tiap Minggu</h3>
+          <p>85.000+ pembaca sudah berlangganan. Gratis, bebas spam.</p>
+          <input class="nl-input" type="email" placeholder="Email Anda…">
+          <button class="nl-btn">Daftar Sekarang!</button>
+        </div>
+
+        <!-- AD SIDEBAR 2 -->
+        <div class="ad-placeholder ad-placeholder-lg" style="margin-top:0;">
+          📢 Google AdSense<br><strong>300×600 Half Page</strong>
+        </div>
+      </aside>
+    </div>
+  `;
+
+  overlay.classList.add('open');
+  overlay.scrollTop = 0;
+  document.body.style.overflow = 'hidden';
+}
+
+function closeArticle() {
+  document.getElementById('article-overlay').classList.remove('open');
+  document.body.style.overflow = '';
+  window.scrollTo(0, 0);
+}
+
+function showHome() {
+  closeArticle();
+}
+
+// Read progress bar
+document.getElementById('article-overlay').addEventListener('scroll', function() {
+  const el = this;
+  const winScroll = el.scrollTop;
+  const height = el.scrollHeight - el.clientHeight;
+  const scrolled = height > 0 ? (winScroll / height) * 100 : 0;
+  document.getElementById('readProgress').style.width = scrolled + '%';
+});
+
+// Category pills active toggle
+document.querySelectorAll('.cat-pill').forEach(pill => {
+  pill.addEventListener('click', function(e) {
+    e.preventDefault();
+    document.querySelectorAll('.cat-pill').forEach(p => p.classList.remove('active'));
+    this.classList.add('active');
+  });
+});
+</script>
+
+</body>
+</html>
